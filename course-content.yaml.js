@@ -630,6 +630,24 @@ parts:
     sections:
       - block: F1
         folder: Part_F/F1_The_Consumers_Problem
+        nav: Consumer’s Problem
+        title: The Consumer’s Problem
+        description: Given their budget constraint from factor markets, consumers maximize utility by choosing the optimal combination of goods where marginal utility per dollar is equal across all goods.
+        episode:
+          description: "*Consumer choice*"
+        reading:
+          chapter: 6
+          topic: Consumer choices
+        vignette:
+          video: l2uq30_Cg10
+          description: "*Consumer choice practice problems with video walkthrough*"
+        dates:
+          class: '2026-11-30'
+          recitation: '2026-12-04'
+          homework: '2026-12-06'
+
+      - block: F2
+        folder: Part_F/F2_Factor_Markets
         nav: Factor Markets
         title: Factor Markets
         description: Factor markets determine the income that households earn from selling their labor and capital, which becomes the budget constraint for consumer choice.
@@ -641,24 +659,6 @@ parts:
         vignette:
           video: n3LpswjCp6w
           description: "*Factor markets practice problems with video walkthrough*"
-        dates:
-          class: '2026-11-30'
-          recitation: '2026-12-04'
-          homework: '2026-12-06'
-
-      - block: F2
-        folder: Part_F/F2_Factor_Markets
-        nav: Consumer Choice
-        title: Consumer Choice
-        description: Given their budget constraint from factor markets, consumers maximize utility by choosing the optimal combination of goods where marginal utility per dollar is equal across all goods.
-        episode:
-          description: "*Consumer choice*"
-        reading:
-          chapter: 6
-          topic: Consumer choices
-        vignette:
-          video: l2uq30_Cg10
-          description: "*Consumer choice practice problems with video walkthrough*"
         dates:
           class: '2026-12-02'
           recitation: '2026-12-04'
