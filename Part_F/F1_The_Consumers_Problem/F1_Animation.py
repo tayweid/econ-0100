@@ -817,14 +817,6 @@ class EpisodeF1(Scene):
                   TransformFromCopy(price_b_letter, price_bottom), run_time=1.4)
         self.pause('3.c.changes')
 
-        # ---- 3.c.exercise · The handout's Q1, with two bundles on the line found: students finish the line
-        # themselves, and the animation then does the same.
-        shown = card_in('Q1', NEVILLE,
-                      [r'Set up Neville'"'"r's budget constraint with pumpkin pasties on the vertical axis and '
-                       r'chocolate frogs on the horizontal axis. Clearly label the axes and intercepts.'])
-        self.pause('3.c.exercise')
-        card_out(shown)
-
         # ---- 3.d.move · Toward the whole line: the point moves on a little, the budget constraint is drawn behind
         # it, and the green and red differences grow with it. The still marks are swapped for the live ones first.
         self.remove(note, first_piece, bought_dot, bought_guides, bought_trade, ten, twenty)
@@ -945,6 +937,14 @@ class EpisodeF1(Scene):
         self.play(TransformFromCopy(a_rows['solved'][2], a_landing), run_time=1.4)
         self.remove(a_landing)                             # the 50 was already on the axis
         self.pause('3.f')
+
+        # ---- 3.f.exercise · The handout's Q1, once the whole budget constraint and both intercepts are on the board
+        # (moved here 2026-11-30: each card comes right after its idea, not a beat before).
+        shown = card_in('Q1', NEVILLE,
+                      [r'Set up Neville'"'"r's budget constraint with pumpkin pasties on the vertical axis and '
+                       r'chocolate frogs on the horizontal axis. Clearly label the axes and intercepts.'])
+        self.pause('3.f.exercise')
+        card_out(shown)
 
         # ---- 3.g.sliders · A's rows leave, and the list comes down onto its sliders.
         self.play(FadeOut(a_rows['everything']))
@@ -1205,16 +1205,6 @@ class EpisodeF1(Scene):
         self.pause('4.g.exercise')
         card_out(shown)
 
-        # ---- 5.a.exercise · The handout's Q3, before the price change answers it.
-        shown = card_in('Q3',
-                      r'Surprisingly an unusual fungus blight in Columbia causes the price of chocolate frogs to double '
-                      r'right before the winter holiday season.',
-                      [r'On the graph, draw Neville'"'"r's budget constraint and optimal bundle from Q2, then the effect of the blight '
-                       r'on his budget constraint. Show on the horizontal axis what happens to his optimal quantity of '
-                       r'chocolate frogs.'])
-        self.pause('5.a.exercise')
-        card_out(shown)
-
         # ---- 5.a.price · The price change on its own first (Taylor, 2026-11-30): one graph, still in the centre. The
         # price of A doubles, the budget constraint pivots in from a grey copy of where it was, and the optimal bundle
         # and its curve follow. Then the price goes back, and only after that does the second graph arrive and the
@@ -1256,6 +1246,16 @@ class EpisodeF1(Scene):
         note = teaching('The price of A doubles, and the buyer chooses less of A.')
         self.play(FadeIn(drop), FadeIn(drop_word), FadeIn(note))
         self.pause('5.a.price')
+
+        # ---- 5.a.price.exercise · The handout's Q3, right after the price change it asks about.
+        shown = card_in('Q3',
+                      r'Surprisingly an unusual fungus blight in Columbia causes the price of chocolate frogs to double '
+                      r'right before the winter holiday season.',
+                      [r'On the graph, draw Neville'"'"r's budget constraint and optimal bundle from Q2, then the effect of the blight '
+                       r'on his budget constraint. Show on the horizontal axis what happens to his optimal quantity of '
+                       r'chocolate frogs.'])
+        self.pause('5.a.price.exercise')
+        card_out(shown)
         self.remove(note, drop, drop_word)
         self.play(price_a.animate.set_value(PRICE_A), run_time=1.4, rate_func=smooth)
         mid_budget.clear_updaters()
@@ -1363,15 +1363,6 @@ class EpisodeF1(Scene):
         self.play(FadeIn(demand_word), FadeIn(note))
         self.pause('5.c')
 
-        # ---- 5.c.exercise · The handout's Q4, before the income change answers it.
-        shown = card_in('Q4',
-                      r'The holiday season saw an increase in demand for deliveries (his chosen career), leading him to '
-                      r'earn an extra 40 galleons.',
-                      [r'Use a graph to show what happened to Neville'"'"r's optimal consumption bundle in response to the surge '
-                       r'during the holiday season. Both are normal goods, meaning demand increases with income.'])
-        self.pause('5.c.exercise')
-        card_out(shown)
-
         # ---- 5.d · Back to a price of 2. The second graph now has income on its vertical axis. One move (Taylor,
         # 2026-11-30): the demand graph, its title and its line fade out while the income graph, title and line fade
         # in, and the price rolls back underneath, all in a single play.
@@ -1400,6 +1391,15 @@ class EpisodeF1(Scene):
         note = teaching('Income rises, and the buyer chooses more of both.')
         self.play(FadeIn(note))
         self.pause('5.e')
+
+        # ---- 5.e.exercise · The handout's Q4, right after the income change it asks about.
+        shown = card_in('Q4',
+                      r'The holiday season saw an increase in demand for deliveries (his chosen career), leading him to '
+                      r'earn an extra 40 galleons.',
+                      [r'Use a graph to show what happened to Neville'"'"r's optimal consumption bundle in response to the surge '
+                       r'during the holiday season. Both are normal goods, meaning demand increases with income.'])
+        self.pause('5.e.exercise')
+        card_out(shown)
 
         # ---- 5.f · Every income, down to 40 and back: the traced line on the right is the Engel curve.
         self.remove(note)

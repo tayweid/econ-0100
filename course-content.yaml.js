@@ -627,6 +627,7 @@ parts:
     tagline: People respond to many interacting incentives.
     introduction: >-
       Part F brings us full circle, exploring what to do when we can’t have everything. We start by connecting Factor Markets and the Labor Market to buyer’s income in Final Goods markets, which shapes their Budget Constraint. To understand choices within this constraint, we rank preferences using Utility and map Indifference Curves. The Consumer’s Problem is solved at the highest attainable indifference curve within the budget constraint, where the Marginal Rate of Substitution equals the Marginal Rate of Transformation. 
+    links: [{label: Skillsheet, file: Part_F/F_Skillsheet.pdf}]
     sections:
       - block: F1
         folder: Part_F/F1_The_Consumers_Problem
@@ -635,12 +636,16 @@ parts:
         description: Given their budget constraint from factor markets, consumers maximize utility by choosing the optimal combination of goods where marginal utility per dollar is equal across all goods.
         episode:
           description: "*Consumer choice*"
+        exercise:
+          post: never              # held back: the handout is being revised (2026-11-30)
         reading:
           chapter: 6
           topic: Consumer choices
         vignette:
           video: l2uq30_Cg10
           description: "*Consumer choice practice problems with video walkthrough*"
+        homework:
+          post: never              # taken down 2026-11-30
         dates:
           class: '2026-11-30'
           recitation: '2026-12-04'
@@ -659,6 +664,8 @@ parts:
         vignette:
           video: n3LpswjCp6w
           description: "*Factor markets practice problems with video walkthrough*"
+        homework:
+          post: never              # taken down 2026-11-30
         dates:
           class: '2026-12-02'
           recitation: '2026-12-04'
@@ -670,11 +677,13 @@ parts:
           when: 'Fri Dec 11, during the Final Exam Period: 8 AM for the Noon section, 9 AM for the 1 PM section'
           description: >-
             You will begin to learn that if you understand the concepts and do the work in the Vignettes, Homework, and Demo, you're going to be in good shape on the Checkpoint.
-          demo:
-            video: zkn0CXaNOJY
-            file: F1
+          demo: {}                 # Demo F is not built yet: no sheet and no video to link
+          extras_tiles: true
           extras:
+            - name: Demo F1
+              video: zkn0CXaNOJY
+              links: [{label: Demo F1, file: Part_F/F_Demo/Demo_F1.pdf}, {label: Solutions, file: Part_F/F_Demo/Demo_F1_sols.pdf}]
             - name: Demo F2
               video: DVHvgb_kJDY
-              files: F2
+              links: [{label: Demo F2, file: Part_F/F_Demo/Demo_F2.pdf}, {label: Solutions, file: Part_F/F_Demo/Demo_F2_sols.pdf}]
 `;
