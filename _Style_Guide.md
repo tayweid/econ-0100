@@ -141,6 +141,7 @@ axis names remain white (§4).
 | `TITLE` | `#4A8FF0` | 5.1:1 | the brand azure. Titles only — see the reservation rule above. (Was #0096FF.) |
 | `DEFINITION` | `#E5C044` | 8.9:1 | defined terms and the entire current-beat teaching line: an action, question, definition, or takeaway (§3). (Was #FFD700 — softened; still unmistakably gold, no longer a highlighter.) |
 | `FOCUS` | `#FFE14D` | 13.4:1 | transient attention: wiggles, the optimum dot, the framebox, principle lines in E. The bright step of the same gold family (was pure YELLOW). Never a persistent curve color. |
+| `RED_TEXT` | `#F2959B` | 7.3:1 | **red words and numbers** (`GUIDE_TEXT`, `BUDGET_TEXT`): readouts, their symbols, and red terms in equations. The mark `RED` `#C63944` is 3.1:1 on the ground, under the 4.5:1 text floor, and a colorblind student found it hard to read (2026-11-29). If it's red words, it's `RED_TEXT`; if it's a red line, dot or fill, it's `RED`. |
 | `ON_FILL` | `BG` | — | text sitting on a solid token-colored fill (e.g. the farm card) |
 
 **Yellow teaching text**: use `DEFINITION` gold for the entire line stating
@@ -149,6 +150,18 @@ place is the reserved bottom strip. Titles name the main topic in `TITLE` azure;
 optional subtitles supply context in `CAPTION` grey. Do not move the beat's
 question into either heading role. This supersedes the question-title rule
 (2026-10-07). `FOCUS` remains the separate token for temporary model highlights.
+
+**The yellow line does not repeat the screen (2026-11-30).** Do not put a
+detail in the yellow line that is already shown somewhere else on screen. If
+the graph, an axis readout, a label or a panel shows a number or a name, the
+line states the idea and leaves the value to the mark that carries it: “Compare
+e with another bundle, f.”, not “…f: 30 of A and 20 of B.” beside guides that
+read 30 and 20. A number belongs in the line only when the line is the one
+place it appears.
+
+**The yellow line is one line (2026-11-30).** It never wraps to a second
+line. Keep it to about 70 characters at `DEFINITION_SCALE`; if the idea needs
+more, cut the detail the screen already shows or split it across two beats.
 
 **Carry meaning from graph to math.** Price, selected quantity, and MB/MC
 readouts are `GUIDE` red, including the corresponding symbols and substituted
@@ -635,6 +648,26 @@ available space.
    delegated worker. Include this restriction in any implementation handoff.
 
 ## 9. Decisions
+
+### The yellow line carries no detail shown elsewhere (2026-11-30)
+
+Reviewing F1, Taylor cut the quantities out of a yellow line that sat under a
+graph already showing them, and asked for it to be recorded as a high-level
+preference: do not include detail in the yellow note that is shown somewhere
+else. The rule is in §2a. F1 and F2 follow it; earlier episodes adopt it when
+next edited.
+
+### Red text is the lighter red (2026-11-29)
+
+A colorblind student told Taylor that red text is hard for him to read. Red
+words and numbers now use `RED_TEXT` `#F2959B` (7.3:1 on the ground), which
+still reads as red beside the mark; red lines, dots, boxes and fills keep
+`RED` `#C63944` (3.1:1). `style.py` carries `RED_TEXT` with the aliases
+`GUIDE_TEXT` and `BUDGET_TEXT`, and Graphite's `tokens.json` carries it as
+`text.red_text`. This applies across the course: wherever this guide says a
+readout, symbol or number is `GUIDE` red, its text is `GUIDE_TEXT` and its
+guide line and dot are `GUIDE`. F1 and F2 use it now; each earlier episode
+adopts it when next edited.
 
 ### Title, subtitle, and current-beat text (2026-10-07)
 

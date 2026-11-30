@@ -39,6 +39,7 @@ BLUE = '#128A9B'
 ORANGE = '#E2803A'
 GREEN = '#34B57A'
 RED = '#C63944'
+RED_TEXT = '#F2959B'     # red for words and numbers: 7.3:1 on BG where RED is 3.1:1 (a colorblind student, 2026-11-29). Lines and dots stay RED.
 PURPLE = '#A99CF2'
 PINK = '#C95AC0'
 
@@ -50,6 +51,7 @@ DWL = MUTED
 GOV = GREEN
 EXT = PINK
 GUIDE = RED              # P*/Q* lines, equilibrium dot, readouts
+GUIDE_TEXT = RED_TEXT    # the readouts' numbers and names
 AREA_OPACITY = 0.35
 DWL_OPACITY = 0.5
 
@@ -78,6 +80,7 @@ GOOD_A = BLUE
 GOOD_B = GREEN
 INCOME = RED
 BUDGET = RED
+BUDGET_TEXT = RED_TEXT
 INDIFFERENCE = BLUE
 
 # ----------------------------------------------------------------- frame
