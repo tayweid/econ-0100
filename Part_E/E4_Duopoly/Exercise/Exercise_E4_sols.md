@@ -18,7 +18,7 @@ Flue networks forms a convenient form of communication and transportation for th
 
 ### Warmup | One Flue Network
 
-The history of flue networks started with Fast Flue Inc. At one point they were the only network. They had a marginal revenue of $MR = 120 - 2Q${++ and a marginal cost of $MC = 2Q$++}.
+The history of flue networks started with Fast Flue Inc. At one point they were the only network. They had a marginal revenue of $MR = 120 - 2Q$ and a marginal cost of $MC = 2Q$.
 
 a\) As a monopolist how many trips would Fast Flue Inc. sell?\
 b\) What price would they charge per trip?
@@ -64,7 +64,7 @@ $$
 
 a\) What is the Nash equilibrium quantity?\
 b\) What is the market price at this equilibrium?\
-c\) What profit does Fast Flue Inc. make in equilibrium? {++ Its average total cost at this quantity is 61.5 galleons. ++}
+c\) What profit does Fast Flue Inc. make in equilibrium? Its average total cost at this quantity is 61.5 galleons.
 
 :::
 
@@ -112,7 +112,8 @@ On the graph, the two networks’ marginal cost together is $MC = Q$ (each sells
 
 :::
 
-<!-- HELD PARTS: cut from the handout on 2026-11-18, by the trim and then by Taylor’s rewrite. Kept here to reuse.
+<!--
+HELD PARTS: cut from the handout on 2026-11-18, by the trim and then by Taylor’s rewrite. Kept here to reuse.
 
 ## Q1 | A Second Network
 
@@ -143,7 +144,6 @@ d\) Is this equilibrium efficient?
 b\) {++ Which way would a third network move the price and the number of trips? ++}
 
 **b)** **More trips, at a lower price.** A third network adds its own quantity, and each network’s decision then lowers the price mostly on trips it does not sell. Total quantity rises and the price falls toward marginal cost. With three networks, each sells 20 trips, so $Q = 60$ and $P = 60$. Each network’s marginal cost at 20 trips is 40, still below the price, so the outcome is closer to efficient but not there.
-
 -->
 
 <!--
