@@ -162,7 +162,11 @@ parts:
             - label: Solutions V5
               file: 'Part_A/A_Demo/Reattempt_A_5_sols.pdf'
             - label: Solutions V6
-              file: 'Part_A/A_Demo/Reattempt_A_5_sols.pdf'
+              file: 'Part_A/A_Demo/Reattempt_A_6_sols.pdf'
+            - {label: Solutions V7, file: Part_A/A_Demo/Reattempt_A_7_sols.pdf}
+            - {label: Solutions V8, file: Part_A/A_Demo/Reattempt_A_8_sols.pdf}
+            - {label: Solutions V9, file: Part_A/A_Demo/Reattempt_A_9_sols.pdf}
+            - {label: Solutions V10, file: Part_A/A_Demo/Reattempt_A_10_sols.pdf}
           description: >-
             Checkpoint A covers everything in Part A. If you understand the concepts and do the work in the Vignettes, Homework, and Demo, you're going to be in good shape on the Checkpoint.
           demo:
@@ -313,7 +317,7 @@ parts:
           date: '2026-10-05'
           description: >-
             Checkpoint B covers everything in Part B. If you understand the concepts and do the work in the Vignettes, Homework, and Demo, you're going to be in good shape on the Checkpoint.
-          links: [{label: Solutions V1, file: Part_B/B_Demo/Checkpoint_B_1_sols.pdf}, {label: Solutions V2, file: Part_B/B_Demo/Checkpoint_B_2_sols.pdf}, {label: Solutions V3, file: Part_B/B_Demo/Checkpoint_B_3_sols.pdf}, {label: Solutions V4, file: Part_B/B_Demo/Checkpoint_B_4_sols.pdf}, {label: Solutions V5, file: Part_B/B_Demo/Reattempt_B_5_sols.pdf}, {label: Solutions V6, file: Part_B/B_Demo/Reattempt_B_6_sols.pdf}]
+          links: [{label: Solutions V1, file: Part_B/B_Demo/Checkpoint_B_1_sols.pdf}, {label: Solutions V2, file: Part_B/B_Demo/Checkpoint_B_2_sols.pdf}, {label: Solutions V3, file: Part_B/B_Demo/Checkpoint_B_3_sols.pdf}, {label: Solutions V4, file: Part_B/B_Demo/Checkpoint_B_4_sols.pdf}, {label: Solutions V5, file: Part_B/B_Demo/Reattempt_B_5_sols.pdf}, {label: Solutions V6, file: Part_B/B_Demo/Reattempt_B_6_sols.pdf}, {label: Solutions V7, file: Part_B/B_Demo/Reattempt_B_7_sols.pdf}, {label: Solutions V8, file: Part_B/B_Demo/Reattempt_B_8_sols.pdf}]
           demo:
             video: xMhI4kJC-mA
             links: [{label: Demo B, file: Part_B/B_Demo/Demo_B.pdf}, {label: Solutions, file: Part_B/B_Demo/Demo_B_sols.pdf}]
@@ -413,7 +417,7 @@ parts:
           date: '2026-10-19'
           description: >-
             Checkpoint C covers everything in Part C. You will begin to learn that if you understand the concepts and do the work in the Vignettes, Homework, and Demo, you're going to be in good shape on the Checkpoint.
-          links: [{label: Solutions V1, file: Part_C/C_Demo/Checkpoint_C_1_sols.pdf}, {label: Solutions V2, file: Part_C/C_Demo/Checkpoint_C_2_sols.pdf}, {label: Solutions V3, file: Part_C/C_Demo/Checkpoint_C_3_sols.pdf}, {label: Solutions V4, file: Part_C/C_Demo/Checkpoint_C_4_sols.pdf}]
+          links: [{label: Solutions V1, file: Part_C/C_Demo/Checkpoint_C_1_sols.pdf}, {label: Solutions V2, file: Part_C/C_Demo/Checkpoint_C_2_sols.pdf}, {label: Solutions V3, file: Part_C/C_Demo/Checkpoint_C_3_sols.pdf}, {label: Solutions V4, file: Part_C/C_Demo/Checkpoint_C_4_sols.pdf}, {label: Solutions V5, file: Part_C/C_Demo/Reattempt_C_5_sols.pdf}, {label: Solutions V6, file: Part_C/C_Demo/Reattempt_C_6_sols.pdf}]
           steps:
             - name: Part C Overview
               where: Review Session
@@ -501,6 +505,7 @@ parts:
           date: '2026-11-02'
           description: >-
             Checkpoint D covers everything in Part D. You will begin to learn that if you understand the concepts and do the work in the Vignettes, Homework, and Demo, you're going to be in good shape on the Checkpoint.
+          links: [{label: Solutions V1, file: Part_D/D_Demo/Checkpoint_D_1_sols.pdf}, {label: Solutions V2, file: Part_D/D_Demo/Checkpoint_D_2_sols.pdf}, {label: Solutions V3, file: Part_D/D_Demo/Checkpoint_D_3_sols.pdf}, {label: Solutions V4, file: Part_D/D_Demo/Checkpoint_D_4_sols.pdf}]
           demo:
             name: Walkthrough
             description: >-
