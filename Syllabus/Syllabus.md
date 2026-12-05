@@ -1,101 +1,172 @@
 ---
+linestretch: 1.1
 plass:
   number-equations: false
 ---
 
-# Econ 0100 | Fall 2026
+# ECON 0100 | FALL 2026 
 
-**Teaching Team**\
-Taylor J. Weidman, PhD · 4702 Posvar · taylorjweidman@pitt.edu\
-    Office hours Wed & Thu 2:30–3:30\
-Zoe Bergschneider, Undergraduate TA · 4925 Posvar\
-    Office hours Tue & Thu 11–12 and 2:30–3:30
+*David Lawrence 120 $\cdot$ Mon/Wed $\cdot$ 12PM or 1PM*
 
-## Course Description
+::::: {.columns gutter=2em}
 
-Economists ask a big question, “What choices should we make when we can’t have everything?” Each of us make hundreds of choices every day as an individual and as a member of a larger social, economic, and political environment. This class is about this question, examining individual choices and how choices interact in groups. Tools in this class organize your thinking about decisions we face as individuals and as a society.
+:::: {.column width=54.002%}
 
-In Part A we set the table for the semester by building a model of cooperation, production, and shared benefit. In Part B we examine how markets can coordinate cooperation across large groups of decision-makers. In Part C we introduce externalities and other ways markets fail, along with some policy tools to correct the problems. In Part D we study strategic interaction: games, the commons, public goods, and voting. In Part E we consider how sellers’ decisions generate the supply curve, examining market power and decision dynamics. In Part F we close out the semester by building a model of buyers’ choices, generating the demand curve.
+::: {.table style=plain density=compact font-size=0.85em rules=0:light spans="r0c0:3x1 r2c0:2x1" aligns="r1c0:default r1c1:default r1c2:default r3c0:default r3c1:default r3c2:default"}
 
-Economics relies heavily on mathematics as a cognitive step-stool. Proficiency in algebra is helpful for this class. But no matter who you are or where you’re coming from, if you’re willing to work hard, you are more than capable of excelling in the class. Welcome!
-
-## Logistics
-
-Classes meet in David Lawrence 120 on most Mondays and Wednesdays at 12PM an 1PM. Classes introduce new ideas, work through exercises, run simulations, and offer Checkpoints. Your TA will facilitate guided practice in your recitation on Thursday or Friday. These recitations are a low-stakes environment for longer practice sessions in a smaller groups of students broken out from the lecture. Then we’ll send you off to finish studying and work on your homework with your classmates. Economics is best learned through practice, so put in the time and reps to master it.
-
-Core course resources include:
-
-- **Teaching Assistants** are highly trained economists in the graduate department who are 1) your first person of contact with questions, and 2) facilitate weekly recitations. Do not hesitate to be in touch with your TA. Office hours for the teaching team are at the top of this syllabus.
-
-- **Course Website** holds the class together, where you’ll find:
-
-  - **The Skillsheet** lists every assessed skill your grade is built from.
-  - **Videos** cover core content.
-  - **Homework** for your practice.
-  - **Demos** as extra practice problem videos for the Checkpoints.
-  - **Office Hours** are a great resource. Come see any of us!
-
-- **Canvas** records your passed skills and my announcements.
-
-- **Gradescope** will be the portal to collect and return assignments.
-
-- **The Textbook** for the class is OpenStax’s *Principles of Microeconomics* (3rd edition) — a free, openly licensed textbook you can read on the web or download as a PDF at https://openstax.org. A copy is also posted on the course page. If you’d like a second reference, Gregory Mankiw’s *Principles of Microeconomics* is excellent, and used copies of any edition are inexpensive. Let me know if you have questions.
-
-## Grading
-
-You belong in my classroom no matter your grade in the class. I’ve deliberately designed the class to push you to do excellent work and give you the best opportunity to succeed. In return I expect you to work hard.
-
-Your Final Grade is the percentage of assessed **skills** that you pass/no-pass on **Checkpoints** and **Reattempts**. Checkpoints and Reattempts allow you to save your progress in the class: skills you pass stay passed; and if you no-pass a skill on an in-class Checkpoint, you can try again during a Reattempt. The assessed skills are those that appear on a Checkpoint this semester and are recorded on the **Skillsheet** with their posted standard. If you meet the standard, you pass the skill. For example, if you pass 94% of the skills, your final grade is a 94%. Letter grades follow the standard breaks:
-
-::: {.table style=grid inset=9pt columns="auto auto auto auto auto auto" valign=middle}
-
-|   |   |   |   |   |   |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 97.0% and above | A+ | 93.0% to 96.9% | A | 90.0% to 92.9% | A- |
-| 87.0% to 89.9% | B+ | 83.0% to 86.9% | B | 80.0% to 82.9% | B- |
-| 77.0% to 79.9% | C+ | 73.0% to 76.9% | C | 70.0% to 72.9% | C- |
-| 67.0% to 69.9% | D+ | 63.0% to 66.9% | D | 60.0% to 62.9% | D- |
+| **TEACHING TEAM** |   |   |
+| :--- | :--- | :--- |
+|   |   |   |
+| **Taylor J. Weidman, PhD** |   | taylorjweidman@pitt.edu |
+|   |   |   |
+| **Aaron** | Graduate TA | aar247@pitt.edu |
+| **Behrooz** | Graduate TA | behroozmoosavi@pitt.edu |
+| **Brianna** | Graduate TA | brf94@pitt.edu |
+| **Fizzah** | Graduate TA | fizzah.malik@pitt.edu |
+| **Shihas** | Graduate TA | shihas.abdulrazak@pitt.edu |
+| **Zoe** | Undergraduate TA |   |
 
 :::
 
-Below 60% is an F. There is no curve: your grade does not depend on anyone else’s grade. Everyone can get an A, and I’d be thrilled!
+Reach out to us. But first, check the syllabus and the course page. Your question is likely already answered there. If not, email with a direct question.[^1]
 
-There will be one Checkpoint for each of the six parts: Parts A-E in class roughly every other week (dates in the schedule below) and Part F during the Final Exam Period. Your study of a skill does not end at the Checkpoint. Reattempt sessions will be offered throughout the semester (timing and logistics will be announced on Canvas). Reattempts can only help you: all skills you’ve passed stay passed. A reattempt replaces your first attempt  *only* *in your favor*. You only redo the skills you haven’t yet passed.
+::::
 
-The Final Exam Period will include Checkpoint F and a reattempt session. 
+:::: {.column width=45.998%}
 
-During Checkpoints and Reattempts
+::: {.table style=plain density=compact font-size=0.85em rules=0:light spans=r0c0:4x1}
 
-1. You may use material from your notes and the textbook.
-2. You may not use any electronic material other than a calculator.
-3. Your exam should be your own and is subject to the Academic Conduct Code (below). If you are **at all unclear** about a particular piece of material with respect to these two guidelines, it is your responsibility to clarify its appropriateness with the instructor. This is taken very seriously.
+| **OFFICE HOURS** |   |   |   |
+| :--- | :--- | :--- | :--- |
+| *Tuesday* | 10:15–12:15 | **Aaron** | Posvar 4515 |
+|   | 11–noon | **Zoe** | Posvar 4925 |
+|   | 11–1 | **Fizzah** | Posvar 4911 |
+|   | 2:30–3:30 | **Zoe** | Posvar 4925 |
+| *Wednesday* | 10–noon | **Brianna** | Posvar 4715 |
+|   | 2:30–3:30 | **Taylor** | Posvar 4702 |
+| *Thursday* | 11–noon | **Zoe** | Posvar 4925 |
+|   | 1:30–3:30 | **Behrooz** | Posvar 4925 |
+|   | 2:30–3:30 | **Taylor** | Posvar 4702 |
+|   | 2:30–3:30 | **Zoe** | Posvar 4925 |
+|   | 3–5 | **Shihas** | Posvar 4911 |
 
-### Practice
+:::
 
-Learning is done through study and practice. Practice unlocks skills on the Checkpoints and Reattempts. 
+::::
 
-- Complete **2 of 3** types of practice for a skill to unlock a first attempt.
-- Complete **3 of 3** types of practice for a skill to unlock a reattempt.
+:::::
+
+## What Is Microeconomics? 
+
+Economists ask a big question, “What choices should we make when we can’t have everything?” Each of us make hundreds of choices every day as an individual and as a member of a larger social, economic, and political environment. This class is about this question, examining individual choices and how choices interact in groups. Tools in this class organize your thinking about decisions we face as individuals and as a society.
+
+In ***Part A*** we set the table for the semester by building a model of cooperation, production, and shared benefit. In ***Part B*** we examine how markets can coordinate cooperation across large groups of decision-makers. In ***Part C*** we introduce externalities and other ways markets fail, along with some policy tools to correct the problems. In ***Part D*** we study strategic interaction: games, the commons, public goods, and voting. In ***Part E*** we consider how sellers’ decisions generate the supply curve, examining market power and decision dynamics. In ***Part F*** we close out the semester by building a model of buyers’ choices, generating the demand curve.
+
+Economics relies heavily on mathematics as a cognitive step-stool. Proficiency in algebra is helpful for this class. But no matter who you are or where you’re coming from, if you’re willing to work hard, you are more than capable of excelling in the class. Welcome!
+
+## What I Expect Of You
+
+I’ve designed the class to push you to do excellent work and give you the opportunity to succeed. In return I expect you to work hard. Here is my expectation for how you engage with this class:
+
+1. *Come to class everyday.* Classes introduce new ideas, work through Exercises, run simulations, and offer Checkpoints.
+2. *Come to recitation every week.* Your TA is a highly trained economist who will facilitate guided practice in your recitation on Thursday or Friday. These recitations are a low-stakes environment for longer practice sessions in a smaller groups of students broken out from the lecture.
+3. *Turn in homework every week.* Do this with classmates and turn in your own work. 
+4. *Stay up-to-date with announcements, the course page, and assignments.* 
+   - **Canvas** has your skillsheet reports and my announcements. 
+   - **The Course Website** holds the class together, with videos covering the core content, all the practice materials, and Demos for extra preparation ahead of the Checkpoints. 
+   - **Gradescope** will be the portal to collect and return assignments.
+   - **The Textbook** for the class is OpenStax’s *Principles of Microeconomics* (3rd edition), which is a free, openly licensed textbook, posted on the course page (https://openstax.org).
+
+Economics is best learned through practice. You must put in the time and reps to master it. This course is set up to make that as straightforward as possible. **It’s your job to do the work.**
+
+## Practice
+
+*Use practice to show you what you do not yet understand and to unlock skills on Checkpoints.*
+
+Practice is graded for completion, so there is no reason to turn in perfect answers that you do not understand. You are more than welcome to make mistakes. Use the posted solutions as guidance on to better understand the ideas. 
 
 Each skill has three types of practice:
 
-1. **Exercises (due in class)** are structured practice done *together in class*.
-2. **Vignettes (due in rec.)** are guided practice done *together in recitation*.
-3. **Homework (due on Sundays)** is practice done on *your own time*.
+1. **Exercises** are structured practice done together in class.\
+   Due in class: *submitting work certifies that you did the practice in the room with your classmates.*
+2. **Vignettes** are longer guided practice sessions done together in recitation.\
+   Due in recitation: *submitting work certifies that you did the practice in recitation.*
+3. **Homework** is the final practice, done on outside of class.\
+   Due on Sundays: *work in groups; teach and learn from your peers; turn in your own work.* 
 
-Each Exercise and Vignette is a **certificate of practice done in class**: turning one in certifies that you did that practice in the room with your classmates, in lecture for an Exercise and in recitation for a Vignette.
+Practice work cannot be made up for the skill’s first Checkpoint. However, all practice work can be made up before the next Reattempt with a Check-In.
 
-Practice is graded for completion not correctness. You’re allowed to make mistakes. Group work on homework is strongly encouraged. I’d go as far as to say that if you’re not working in a group, you’re not doing this class right. Teach and learn from your classmates.
+For a Check-In, bring your completed work to me (Taylor) or one of the TAs during office hours, where we will ask you some questions about the work you made up. Check-Ins are an in-person, sit-down conversation: there is not enough time before or after classes / recitations and cannot happen over email. 
 
-You may sit for a Checkpoint even if you have not unlocked every skill. Simply answer the skills you *have* unlocked on schedule. Practice cannot be made up before a Checkpoint. But you may make up any of your missed practice after the Checkpoint during the next Reattempt.
+## Checkpoints
+
+*You belong in my classroom no matter your grade in the class.*
+
+This class does not use points. Your Final Grade is simply the percentage of skills that you have passed on Checkpoints:
+
+$$
+Grade = \frac{Skills Passed}{Skills Assessed}\times 100\%
+$$
+
+Checkpoints are collections of small quizzes. There is one quiz per skill. You pass the skill if you have unlocked the skill and meet the skill’s standard. Every skill and the standard to pass is posted on the Skillsheet. Six skills will be automatically dropped.
+
+For example, if you pass 94% of the skills after the automatic drops, your final grade will be a 94%, with standard letter grade breaks. 
+
+::: {.table style=plain columns="auto auto 14pt auto auto 14pt auto auto 14pt auto auto" font-size=0.8em fills="r0c0:gray r0c3:gray r0c6:gray r0c9:gray r1c0:gray r1c3:gray r1c6:gray r1c9:gray r2c0:gray r2c3:gray r2c6:gray r2c9:gray" borders="r0-2c0-1:all r0-2c3-4:all r0-2c6-7:all r0-2c9-10:all" border-colors=r0-2c0:gray valign=middle}
+
+|   |   |   |   |   |   |   |   |   |   |   |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| A+ | >97.0 |   | B+ | 87.0 − 89.9 |   | C+ | 77.0 − 79.9 |   | D+ | 67.0 − 69.9 |
+| A | 93.0 − 96.9 |   | B | 83.0 − 86.9 |   | C | 73.0 − 76.9 |   | D | 63.0 − 66.9 |
+| A- | 90.0 − 92.9 |   | B- | 80.0 − 82.9 |   | C- | 70.0 − 72.9 |   | D- | 60.0 − 62.9 |
+
+:::
+
+Unlock a skill’s **first attempt** on a Checkpoint by completing **2 of 3** types of practice for that skill. You may sit for a Checkpoint even if you have not unlocked every skill. Simply attempt the skills you *have* unlocked on schedule. Leave locked skills blank. 
+
+Unlock a skill’s **reattempt** on a Checkpoint by completing **3 of 3** types of practice. Your study of a skill does not need to end after your first attempt. You are encouraged to reattempt the skills you have not yet passed. On a reattempt, simply attempt the skills you have unlocked but have not yet passed. Leave blank any skill that is either locked or passed. A reattempt replaces earlier attempts *only* *in your favor*. All skills you’ve passed stay passed.
+
+Checkpoints are open book and open note. Anything on paper is fair game. Nothing electronic is allowed, other than a simple calculator. Your work should be your own and is subject to the Academic Conduct Code (below). It is your responsibility to clarify these guidelines if you are at all unclear. 
+
+There is no curve. Your grade does not depend on anyone else’s grade. Everyone can get an A. I’d be thrilled! 
+
+## Schedule
+
+There are six Parts (A, B, C, D, E, & F) with one Checkpoint for each. Checkpoints A, B, C, D, and E will take place roughly every other week in class. Checkpoint F and a reattempt session will take place during the Final Exam Period. 
+
+\newpage
+
+::: {.table style=grid line-color=gray density=compact columns="auto 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1.35fr 3.6fr" font-size=0.8em fills="r0:gray-dark r1c3:gray r1c4:gray r1c5:gray r1c6:gray r1c9:gray r1c10:gray r1c15:gray r2c3:gray r2c9:gray r2c15:gray r3c3:gray r3c4:gray r3c5:gray r3c6:gray r3c9:gray r3c10:gray r3c15:gray r4c3:gray-dark r4c4:gray r4c5:gray r4c6:gray r4c7:yellow r4c9:yellow r4c10:gray r4c11:yellow r4c14:gray-dark r4c15:gray r4c16:yellow r5c3:yellow r5c4:gray r5c5:gray r5c6:gray r5c9:gray r5c10:gray r5c14:gray-dark r5c15:yellow" valign="r0c0:middle r0c1:middle r0c3:middle r0c7:middle r0c9:middle r0c11:middle r0c15:middle r0c16:middle r1c0:middle r1c1:middle r1c2:middle r1c3:middle r1c4:middle r1c5:middle r1c6:middle r1c7:middle r1c8:middle r1c9:middle r1c10:middle r1c11:middle r1c12:middle r1c13:middle r1c14:middle r1c15:middle r1c16:middle r2c0:top r2c1:middle r2c3:middle r2c7:middle r2c11:middle r2c16:middle r3c1:middle r3c2:middle r3c3:middle r3c4:middle r3c5:middle r3c6:middle r3c7:middle r3c8:middle r3c9:middle r3c10:middle r3c11:middle r3c12:middle r3c13:middle r3c14:middle r3c15:middle r4c0:middle r4c1:middle r4c2:middle r4c3:middle r4c4:middle r4c5:middle r4c6:middle r4c7:middle r4c8:middle r4c9:middle r4c10:middle r4c11:middle r4c12:middle r4c13:middle r4c14:middle r4c15:middle r4c16:middle r5c0:middle r5c1:middle r5c2:middle r5c3:middle r5c4:middle r5c5:middle r5c6:middle r5c7:middle r5c8:middle r5c9:middle r5c10:middle r5c11:middle r5c12:middle r5c13:middle r5c14:middle r5c15:middle" spans="r0c1:2x1 r0c3:4x1 r0c7:2x1 r0c9:2x1 r0c11:4x1 r2c0:1x2 r2c1:2x1 r2c3:4x1 r2c7:2x1 r2c9:2x1 r2c11:4x1 r2c16:1x2 r4c16:1x2" aligns=r2c16:left}
+
+| **Part** | **A** |   | **B** |   |   |   | **C** |   | **D** |   | **E** |   |   |   | **F** | **Final** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Week** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | Fri. Dec. 11 |
+| **Date** | Aug. |   | Sept. |   |   |   | Oct. |   | Oct. |   | Nov. |   |   |   | Nov. | 8AM (12PM Lect.) 9AM (1PM Lecture) |
+|   | 24 | 31 | 7 | 14 | 21 | 28 | 5 | 12 | 19 | 26 | 2 | 9 | 16 | 23 | 30 |   |
+| **Mon** | A0 | A2 |   | B1 | B3 | B5 | **B** | C2 | **C** | D2 | **D** | E2 | E3 |   | F1 | **Checkpoint F** + Reattempts |
+| **Wed** | A1 | A3 | **A** | B2 | B4 |   | C1 | C3 | D1 | D3 | E1 |   | E4 |   | **E** F2 |   |
+
+:::
+
+::: {.table style=plain density=compact columns="auto 1.35fr auto 1fr auto 1fr" font-size=0.8em rules=0:light spans=r0c0:6x1}
+
+| **BLOCKS** |   |   |   |   |   |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **A0** | What is microeconomics? | **B4** | Efficiency | **D3** | Public Goods |
+| **A1** | The production possibility frontier | **B5** | Market Changes | **E1** | Costs of Production |
+| **A2** | Comparative advantage and specialization | **C1** | Externalities | **E2** | Competitive Firms |
+| **A3** | Trade | **C2** | Taxes | **E3** | Monopoly |
+| **B1** | Demand | **C3** | Corrective Policies | **E4** | Duopoly |
+| **B2** | Supply | **D1** | Game Theory | **F1** | The Consumer’s Problem |
+| **B3** | Equilibrium | **D2** | Common Resources | **F2** | Factor Markets |
+
+:::
+
+I reserve the right to modify all materials/procedures.
 
 ## Disability Services
 
 If I were a student at Pitt today I would qualify for accommodations and would use those resources. If you have a disability for which you are or may be requesting an accommodation, you are encouraged to contact both your instructor and Disability Resources and Services (DRS), 140 William Pitt Union, (412) 648-7890, drsrecep@pitt.edu, (412) 228-5347 for P3 ASL users, as early as possible in the term. DRS will verify your disability and determine reasonable accommodations for this course.
-
-## Email Policy
-
-Don’t hesitate to email me or your TA with questions. When you do, be considerate of a few things. First, I will try to respond to you as quickly as possible. It’s easiest for me to respond if your email has a direct question. I get a considerable number of emails, so during busy times it may take longer than a day or two to get back to you. Second, I do not check emails outside of regular working hours, so if you email me at night or on the weekend, I likely won’t see your email until later. This is a good practice I’d encourage for you too.
 
 ## AI Policy
 
@@ -105,31 +176,4 @@ Artificial intelligence can be a powerful tool and something you will need to be
 
 All students are expected to adhere to the standards of the University of Pittsburgh’s Policy on Academic Integrity. Any violation is a serious matter. Any student engaged in cheating, plagiarism, or other acts of academic dishonesty would be subject to disciplinary action, and may 1) fail all skills assessed on the Checkpoint in question with no reattempt, or 2) receive an F in the class.
 
-## Course Schedule *(Tentative)*
-
-Students are responsible for all covered materials, announcements, and assignments. I reserve the right to modify materials/procedures.
-
-::: {.table style=grid inset=9pt fills=r0:gray-dark valign=middle}
-
-| **Part** | **Classes** | **Read** | **Checkpoint** |
-| :--- | :--- | :--- | :--- |
-| A | Aug. 24 – Sept. 2 | Ch. 1, 2; 19.1–19.3 | Wed. Sept. 9 |
-| B | Sept. 9 – 30 | Ch. 3, 4, 5, 20 | Mon. Oct. 5 |
-| C | Oct. 5 – 14 | Ch. 12 | Mon. Oct. 19 |
-| D | Oct. 19 – 28 | Ch. 10.2, 13, 18 | Mon. Nov. 2 |
-| E | Nov. 2 – 18 | Ch. 7, 8, 9, 10, 11 | Wed. Dec. 2 |
-| F | Nov. 30 – Dec. 2 | Ch. 6 | Final Exam Period |
-
-:::
-
-No class Sept. 7 (Labor Day) or Nov. 23/25 (Thanksgiving Recess).
-
-::: {.table style=grid density=roomy columns="1fr 1fr" fills=r0:gray-dark spans=r0c0:2x1}
-
-|   |   |
-| :---: | :---: |
-| Final Exam Period: Dec. 7–11 |   |
-| Section on M/W at 12PM | Section on M/W at 1PM |
-| Not Yet Set | Not Yet Set |
-
-:::
+[^1]: When you email me or your TA, be considerate of a few things. First, I get a considerable number of emails, so during busy times it may take longer than a day or two to get back to you. Second, I do not check emails outside of regular working hours, so if you email me at night or on the weekend, I likely won’t see your email until later. 
