@@ -50,6 +50,29 @@ See Q1 | A Dangerous Season on the Homework F2 handout (the PDF on the course pa
 ( ) stays the same
 ```
 
+### Q1.4: `Charlie’s budget constraint:`
+
+```
+(x) shifts out, parallel to the first one
+( ) shifts in, parallel to the first one
+( ) pivots out along the treacle tart axis
+( ) pivots in along the treacle tart axis
+```
+
+### Q1.5: `Charlie’s choice of treacle tarts:`
+
+```
+(x) rises
+( ) falls
+( ) stays the same
+```
+
+### Q1.6: `Upload a photo or scan of your two graphs.`
+
+```
+|files|
+```
+
 ## Q2: `Cheaper Tickets`
 
 ```
@@ -81,30 +104,7 @@ See Q2 | Cheaper Tickets on the Homework F2 handout (the PDF on the course page)
 ( ) stays the same
 ```
 
-## Q3: `Charlie’s Choice`
-
-```
-See Q3 | Charlie’s Choice on the Homework F2 handout (the PDF on the course page). Enter your answers here.
-```
-
-### Q3.1: `After the dangerous season, Charlie’s budget constraint:`
-
-```
-(x) shifts out, parallel to the first one
-( ) shifts in, parallel to the first one
-( ) pivots out along the treacle tart axis
-( ) pivots in along the treacle tart axis
-```
-
-### Q3.2: `After the dangerous season, Charlie’s choice of treacle tarts:`
-
-```
-(x) rises
-( ) falls
-( ) stays the same
-```
-
-### Q3.3: `After the price of a ticket falls, Charlie’s budget constraint:`
+### Q2.4: `Charlie’s budget constraint:`
 
 ```
 ( ) shifts out, parallel to the first one
@@ -113,7 +113,7 @@ See Q3 | Charlie’s Choice on the Homework F2 handout (the PDF on the course pa
 ( ) pivots in along the treacle tart axis
 ```
 
-### Q3.4: `After the price of a ticket falls, Charlie’s choice of treacle tarts:`
+### Q2.5: `Charlie’s choice of treacle tarts:`
 
 ```
 ( ) rises
@@ -121,7 +121,7 @@ See Q3 | Charlie’s Choice on the Homework F2 handout (the PDF on the course pa
 ( ) stays the same
 ```
 
-### Q3.5: `Upload a photo or scan of your graphs.`
+### Q2.6: `Upload a photo or scan of your two graphs.`
 
 ```
 |files|

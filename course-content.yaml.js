@@ -652,7 +652,7 @@ parts:
           description: "*Consumer choice practice problems with video walkthrough*"
         homework:
           due: Wednesday, Dec. 9 at 11:59PM
-          post: never              # taken down 2026-11-30
+          solutions: now
         dates:
           class: '2026-11-30'
           recitation: '2026-12-04'
@@ -673,7 +673,7 @@ parts:
           description: "*Factor markets practice problems with video walkthrough*"
         homework:
           due: Wednesday, Dec. 9 at 11:59PM
-          post: never              # taken down 2026-11-30
+          solutions: now
         dates:
           class: '2026-12-02'
           recitation: '2026-12-04'

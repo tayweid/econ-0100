@@ -28,7 +28,7 @@ plass:
 
 :::
 
-Reach out to us. But first, check the syllabus and the course page. Your question is likely already answered there. If not, email with a direct question.[^1]
+Reach out to us. But first, check the syllabus and the course page. Your question is likely already answered there. If not, email with a direct question.
 
 ::::
 
@@ -68,8 +68,8 @@ Economics relies heavily on mathematics as a cognitive step-stool. Proficiency i
 
 I’ve designed the class to push you to do excellent work and give you the opportunity to succeed. In return I expect you to work hard. Here is my expectation for how you engage with this class:
 
-1. *Come to class everyday.* Classes introduce new ideas, work through Exercises, run simulations, and offer Checkpoints.
-2. *Come to recitation every week.* Your TA is a highly trained economist who will facilitate guided practice in your recitation on Thursday or Friday. These recitations are a low-stakes environment for longer practice sessions in a smaller groups of students broken out from the lecture.
+1. *Come to class everyday.* Classes introduce new ideas, work through Exercises, run simulations, and offer Checkpoints. This is valuable time to think and learn and practice. There’s no real substitute. 
+2. *Come to recitation every week.* Your TA is a trained economist who will facilitate guided practice in your recitation on Thursday or Friday. These recitations are a low-stakes environment for longer practice sessions in a smaller groups of students broken out from the lecture.
 3. *Turn in homework every week.* Do this with classmates and turn in your own work. 
 4. *Stay up-to-date with announcements, the course page, and assignments.* 
    - **Canvas** has your skillsheet reports and my announcements. 
@@ -136,15 +136,15 @@ There are six Parts (A, B, C, D, E, & F) with one Checkpoint for each. Checkpoin
 
 \newpage
 
-::: {.table style=plain line-color=gray density=compact font-size=0.8em fills="r0c17:gray-dark r1c3:gray r1c9:gray r1c15:gray r1c17:gray-dark r2c3:gray r2c4:gray r2c5:gray r2c6:gray r2c9:gray r2c10:gray r2c15:gray r3c0:gray-dark r3c1:gray-dark r3c3:gray-dark r3c7:gray-dark r3c9:gray-dark r3c11:gray-dark r3c15:gray-dark r4c3:gray-dark r4c4:gray r4c5:gray r4c6:gray r4c7:yellow r4c9:yellow r4c10:gray r4c11:yellow r4c14:gray-dark r4c15:gray r4c17:yellow r5c3:yellow r5c4:gray r5c5:gray r5c6:gray r5c9:gray r5c10:gray r5c14:gray-dark r5c15:yellow" borders="r0c3-15:bottom r0c17:top+right+left r1c0:right r1c1:all r1c3:right+bottom+left r1c7:right+bottom+left r1c9:right+bottom+left r1c11:right+bottom+left r1c15:right+bottom+left r1c17:right+bottom+left r2c1-15:all r2c17:top+right+left r3c1:top+bottom r3c3:top+bottom r3c7:top+bottom r3c9:top+bottom r3c11:top+bottom r3c15:top+right+bottom r3c17:right+bottom+left r4-5c0:right r4-5c1-15:all r4c17:all" heavy-borders="r0c3-15:bottom r0c17:top+right+left r1c1:top+left r1c3:left r1c7:left r1c9:left r1c11:left r1-2c15:left r1-3c17:right+left r2c1:left r2c3:left r2c7:left r2c9:left r2c11:left r3c1:top+bottom r3c3:top+bottom r3c7:top+bottom r3c9:top+bottom r3c11:top+bottom r3c15:top+bottom r4c1:left r4c3:left r4c7:left r4c9:left r4c11:left r4c15:left r4c17:right+bottom+left r5c1:bottom+left r5c2:bottom r5c3:bottom+left r5c4-6:bottom r5c7:bottom+left r5c8:bottom r5c9:bottom+left r5c10:bottom r5c11:bottom+left r5c12-14:bottom r5c15:bottom+left" valign="r0c0:middle r0c3:middle r0c4:middle r0c5:middle r0c6:middle r0c7:middle r0c8:middle r0c9:middle r0c10:middle r0c11:middle r0c12:middle r0c13:middle r0c14:middle r0c15:middle r0c17:middle r1c0:bottom r1c1:middle r1c3:middle r1c7:middle r1c11:middle r1c17:middle r2c1:middle r2c2:middle r2c3:middle r2c4:middle r2c5:middle r2c6:middle r2c7:middle r2c8:middle r2c9:middle r2c10:middle r2c11:middle r2c12:middle r2c13:middle r2c14:middle r2c15:middle r2c17:middle r3c0:middle r3c1:middle r3c3:middle r3c7:middle r3c9:middle r3c11:middle r3c15:middle r3c17:middle r4c0:middle r4c1:middle r4c2:middle r4c3:middle r4c4:middle r4c5:middle r4c6:middle r4c7:middle r4c8:middle r4c9:middle r4c10:middle r4c11:middle r4c12:middle r4c13:middle r4c14:middle r4c15:middle r4c17:middle r5c0:middle r5c1:middle r5c2:middle r5c3:middle r5c4:middle r5c5:middle r5c6:middle r5c7:middle r5c8:middle r5c9:middle r5c10:middle r5c11:middle r5c12:middle r5c13:middle r5c14:middle r5c15:middle" spans="r0c0:3x1 r1c0:1x2 r1c1:2x1 r1c3:4x1 r1c7:2x1 r1c9:2x1 r1c11:4x1 r3c1:2x1 r3c3:4x1 r3c7:2x1 r3c9:2x1 r3c11:4x1 r4c17:1x2" aligns="r0c0:right r2c17:left r3c17:left"}
+::: {.table style=plain line-color=gray density=compact font-size=0.8em fills="r1c3:gray r1c9:gray r1c15:gray r1c17:gray-dark r2c3:gray r2c4:gray r2c5:gray r2c6:gray r2c9:gray r2c10:gray r2c15:gray r3c0:gray-dark r3c1:gray-dark r3c3:gray-dark r3c7:gray-dark r3c9:gray-dark r3c11:gray-dark r3c15:gray-dark r4c3:gray-dark r4c4:gray r4c5:gray r4c6:gray r4c7:yellow r4c9:yellow r4c10:gray r4c11:yellow r4c14:gray-dark r4c15:gray r4c17:yellow r5c3:yellow r5c4:gray r5c5:gray r5c6:gray r5c9:gray r5c10:gray r5c14:gray-dark r5c15:yellow r5c17:yellow" borders="r0c3-15:bottom r1c0:right r1c1:all r1c3:right+bottom+left r1c7:right+bottom+left r1c9:right+bottom+left r1c11:right+bottom+left r1c15:right+bottom+left r1-2c17:top+right+left r2c1-15:all r3c1:top+bottom r3c3:top+bottom r3c7:top+bottom r3c9:top+bottom r3c11:top+bottom r3c15:top+bottom r3c17:right+bottom+left r4-5c0:right r4-5c1-15:all r4c17:top+right+left r5c17:right+bottom+left" heavy-borders="r0c3-15:bottom r1c1:top+left r1c3:left r1c7:left r1c9:left r1c11:left r1-2c15:right+left r1c17:top+right+left r2c1:left r2c3:left r2c7:left r2c9:left r2c11:left r2-4c17:right+left r3c1:top+bottom r3c3:top+bottom r3c7:top+bottom r3c9:top+bottom r3c11:top+bottom r3c15:top+bottom r4c1:left r4c3:left r4c7:left r4c9:left r4c11:left r4c15:left r5c1:bottom+left r5c2:bottom r5c3:bottom+left r5c4-6:bottom r5c7:bottom+left r5c8:bottom r5c9:bottom+left r5c10:bottom r5c11:bottom+left r5c12-14:bottom r5c15:bottom+left r5c17:right+bottom+left" valign="r0c0:middle r0c3:middle r0c4:middle r0c5:middle r0c6:middle r0c7:middle r0c8:middle r0c9:middle r0c10:middle r0c11:middle r0c12:middle r0c13:middle r0c14:middle r0c15:middle r0c17:middle r1c0:bottom r1c1:middle r1c3:middle r1c7:middle r1c11:middle r1c17:middle r2c1:middle r2c2:middle r2c3:middle r2c4:middle r2c5:middle r2c6:middle r2c7:middle r2c8:middle r2c9:middle r2c10:middle r2c11:middle r2c12:middle r2c13:middle r2c14:middle r2c15:middle r2c17:middle r3c0:middle r3c1:middle r3c3:middle r3c7:middle r3c9:middle r3c11:middle r3c15:middle r3c17:middle r4c0:middle r4c1:middle r4c2:middle r4c3:middle r4c4:middle r4c5:middle r4c6:middle r4c7:middle r4c8:middle r4c9:middle r4c10:middle r4c11:middle r4c12:middle r4c13:middle r4c14:middle r4c15:middle r4c17:middle r5c0:middle r5c1:middle r5c2:middle r5c3:middle r5c4:middle r5c5:middle r5c6:middle r5c7:middle r5c8:middle r5c9:middle r5c10:middle r5c11:middle r5c12:middle r5c13:middle r5c14:middle r5c15:middle r5c17:middle" spans="r0c0:3x1 r1c0:1x2 r1c1:2x1 r1c3:4x1 r1c7:2x1 r1c9:2x1 r1c11:4x1 r3c1:2x1 r3c3:4x1 r3c7:2x1 r3c9:2x1 r3c11:4x1" aligns="r0c0:right r2c17:right r3c17:right"}
 
-| **Week** |   |   | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |   | **Final** |
+| **Week** |   |   | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |   |   |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- | :---: |
-| **Date** | Aug. |   | Sept. |   |   |   | Oct. |   | Oct. |   | Nov. |   |   |   | Nov. |   | Fri. Dec. 11 |
+| **Date** | Aug. |   | Sept. |   |   |   | Oct. |   | Oct. |   | Nov. |   |   |   | Nov. |   | **Final:** Fri. Dec. 11 |
 |   | 24 | 31 | 7 | 14 | 21 | 28 | 5 | 12 | 19 | 26 | 2 | 9 | 16 | 23 | 30 |   | 8AM (12PM Lecture) |
 | **Part** | **A** |   | **B** |   |   |   | **C** |   | **D** |   | **E** |   |   |   | **F** |   | 9AM (1PM Lecture) |
-| **Mon** | A0 | A2 |   | B1 | B3 | B5 | **B** | C2 | **C** | D2 | **D** | E2 | E3 |   | F1 |   | **Checkpoint F** + Reattempts |
-| **Wed** | A1 | A3 | **A** | B2 | B4 |   | C1 | C3 | D1 | D3 | E1 |   | E4 |   | **E** F2 |   |   |
+| **Mon** | A0 | A2 |   | B1 | B3 | B5 | **B** | C2 | **C** | D2 | **D** | E2 | E3 |   | F1 |   | **Checkpoint F** |
+| **Wed** | A1 | A3 | **A** | B2 | B4 |   | C1 | C3 | D1 | D3 | E1 |   | E4 |   | **E** F2 |   | + Reattempts |
 
 :::
 
@@ -175,5 +175,3 @@ Artificial intelligence can be a powerful tool and something you will need to be
 ## Academic Conduct Code
 
 All students are expected to adhere to the standards of the University of Pittsburgh’s Policy on Academic Integrity. Any violation is a serious matter. Any student engaged in cheating, plagiarism, or other acts of academic dishonesty would be subject to disciplinary action, and may 1) fail all skills assessed on the Checkpoint in question with no reattempt, or 2) receive an F in the class.
-
-[^1]: When you email me or your TA, be considerate of a few things. First, I get a considerable number of emails, so during busy times it may take longer than a day or two to get back to you. Second, I do not check emails outside of regular working hours, so if you email me at night or on the weekend, I likely won’t see your email until later.
