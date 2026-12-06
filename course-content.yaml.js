@@ -643,7 +643,7 @@ parts:
         episode:
           description: "*Consumer choice*"
         exercise:
-          post: never              # held back: the handout is being revised (2026-11-30)
+          post: after_date              # held back: the handout is being revised (2026-11-30)
         reading:
           chapter: 6
           topic: Consumer choices
@@ -651,11 +651,12 @@ parts:
           video: l2uq30_Cg10
           description: "*Consumer choice practice problems with video walkthrough*"
         homework:
+          due: Wednesday, Dec. 9 at 11:59PM
           post: never              # taken down 2026-11-30
         dates:
           class: '2026-11-30'
           recitation: '2026-12-04'
-          homework: '2026-12-06'
+          homework: '2026-12-09'
 
       - block: F2
         folder: Part_F/F2_Factor_Markets
@@ -671,11 +672,12 @@ parts:
           video: n3LpswjCp6w
           description: "*Factor markets practice problems with video walkthrough*"
         homework:
+          due: Wednesday, Dec. 9 at 11:59PM
           post: never              # taken down 2026-11-30
         dates:
           class: '2026-12-02'
           recitation: '2026-12-04'
-          homework: '2026-12-06'
+          homework: '2026-12-09'
 
       - checkpoint:
           reattempt: TBA

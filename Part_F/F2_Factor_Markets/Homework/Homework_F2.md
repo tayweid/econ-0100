@@ -10,47 +10,59 @@ plass:
 
 *Homework is a tool to highlight what you don’t yet understand. Grading is for completion, so there are no additional points for turning in perfect answers you don’t fully understand. Use your areas of confusion to guide your study. Work in a group and ask others for help.*
 
-## Factor Markets and Income Distribution
+## Charlie’s Problem
 
-Factor markets determine how income is distributed in the economy. Households sell their labor and capital to firms, who use these factors of production to create goods and services. The prices in factor markets — wages for labor and rent for capital — determine household incomes, which then become the budget constraints for consumer choice.
-
-### Q1 | Labor Market Equilibrium
-
-In a perfectly competitive labor market, if the demand for labor increases while the supply of labor remains constant, what happens to the equilibrium wage rate?
-
- 
-
- 
-
-### Q2 | Marginal Revenue Product
-
-What determines a firm’s demand for labor in the short run?
-
- 
-
- 
-
-### Q3 | Output Price Effects
-
-If the price of the output produced by workers increases, what happens to the demand for labor?
-
- 
-
- 
-
-### Q4 | Economic Rent
-
-What is the economic rent earned by a factor of production?
-
- 
-
- 
-
-### {++ Q5 | Holiday Deliveries ++}
-
-{++ Neville works for a wage in the delivery industry and divides his income between chocolate frogs and pumpkin pasties (both of which are normal goods). The holiday season raises the demand for deliveries. Use two graphs, one of the labor market for delivery workers and one of Neville’s consumer’s problem with chocolate frogs on the horizontal axis, to show what happens to Neville’s choice of chocolate frogs. ++}
+Charlie Weasley works for an hourly wage as a dragon keeper at a large dragon reserve and divides his income between treacle tarts and cauldron cakes *(both of which are normal goods)*.
 
 :::: {.columns gutter=1em}
+
+::: {.column width=54.995%}
+
+### Q1 | A Dangerous Season
+
+After a season of serious burns at the reserves, the profession becomes dramatically less popular among young witches and wizards. Use a graph of the labor market for dragon keepers to show the impact of the dangerous season.
+
+:::
+
+::: {.column width=45.005%}
+
+![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=100%}
+
+:::
+
+::::
+
+:::: {.columns gutter=1em}
+
+::: {.column width=54.995%}
+
+### Q2 | Cheaper Tickets
+
+Reserves earn their income by selling tickets to see the dragons. … the price of a ticket falls. Use a graph of the labor market for dragon keepers to show the impact of the cheaper tickets. ++}
+
+:::
+
+::: {.column width=45.005%}
+
+![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=100%}
+
+:::
+
+::::
+
+ 
+
+\newpage
+
+### {++ Q3 | Charlie’s Choice ++}
+
+{++ Charlie’s wage is his income. Use a labor market graph alongside a graph of his consumer’s problem, with treacle tarts on the horizontal axis. ++}
+
+{++ a) Use two graphs to show what would happen to Charlie’s choice of treacle tarts after the dangerous season. ++}
+
+{++ b) Use two graphs to show what would happen to Charlie’s choice of treacle tarts after the fall in the price of a ticket. ++}
+
+:::: {.columns gutter=1.5em}
 
 ::: column
 
@@ -66,7 +78,7 @@ What is the economic rent earned by a factor of production?
 
 ::::
 
-<!-- Source, 2026-11-29. Q1 to Q4 are the Factor Markets practice questions (F2_Factor_Markets/Practice_Bank/_archive/Homework_F2_v1.md, from the old practice page), verbatim, under this fall’s homework header. The bank file has no answer choices, so the handout leaves room to write and the choices on the Gradescope sheet are Claude’s. Q4, economic rent, is not in Episode F2. Q5 is Claude’s proposal, the one question here on skill F2.1’s two graphs: it retells Exercise F1’s Q4 through the labor market. It is the only marked text. -->
+<!-- Source, 2026-12-05. Rebuilt at Taylor’s direction: the four written questions from the old practice page were unlike the Exercise, the Vignette and the Checkpoint, and are archived with their solutions and Gradescope sheet in F2_Factor_Markets/_archive/2026-12-05_homework/. The bank has no factor-market homework of Taylor’s, so this one is Claude’s proposal on the pattern of Exercise F2 (Molly’s Problem), with a new worker and both shifts reversed: labor supply falls in Q1, labor demand falls in Q2 through the price of the firm’s output (Episode F2, step 2.c), and Q3 carries each wage to the consumer’s problem. Skill F2.1 only; no goods-market question. All question text is marked. -->
 
 <!--
 // GRAPH CODE: keep this note. It draws the embedded graphs in order.
@@ -75,6 +87,10 @@ What is the economic rent earned by a factor of production?
 #set page(width: auto, height: auto, margin: 2pt)
 #set text(font: "New Computer Modern", size: 10pt)
 #fig-text.update(1.3)
+#graph(10, 10, w: 215pt, h: 150pt)
+#pagebreak()
+#graph(10, 10, w: 215pt, h: 150pt)
+#pagebreak()
 #graph(10, 10, w: 215pt, h: 150pt)
 #pagebreak()
 #graph(10, 10, w: 215pt, h: 150pt)

@@ -12,11 +12,11 @@ plass:
 
 :::
 
-*Exercises are a certificate of the work done together in class and offers extra practice outside class.*
+*Exercises are a certificate of the work done together in class.*
 
 ## Molly’s Problem
 
-Molly Weasley recently started an hourly wage job as a Herbologist at a large Herbology firm and divides her income between Yorkshire puddings and roast beef sandwiches *(both of which are normal goods)*. In each of the consumer’s problems below, show Yorkshire puddings on the horizontal axis and roast beef sandwiches on the vertical axis.
+Molly Weasley recently started an hourly wage job as a Herbologist at a large Herbology firm and divides her income between Yorkshire puddings and roast beef sandwiches *(both of which are normal goods)*.
 
 :::: {.columns gutter=1em}
 
@@ -24,11 +24,7 @@ Molly Weasley recently started an hourly wage job as a Herbologist at a large He
 
 ### Q1 | A New Film
 
-{++ A blockbuster wizarding film glamorizes the adventurous and mystical aspects of Herbology, and the profession becomes dramatically more popular among young witches and wizards. Use a graph of the labor market for Herbologists. ++}
-
-{++ a) Show which curve shifts, and in which direction. ++}
-
-{++ b) Show what happens to the wage and to the number of Herbologists. ++}
+A blockbuster wizarding film glamorizes the adventurous and mystical aspects of Herbology, and the profession becomes dramatically more popular among young witches and wizards. Use a graph of the labor market for Herbologists to show the impact of the new film.
 
 :::
 
@@ -52,11 +48,7 @@ Molly Weasley recently started an hourly wage job as a Herbologist at a large He
 
 ### Q2 | Curing Magical Maladies
 
-{++ A standard Herbology technique is discovered to cure previously untreatable magical maladies. Use a graph of the labor market for Herbologists. ++}
-
-{++ a) Show which curve shifts, and in which direction. ++}
-
-{++ b) Show what happens to the wage and to the number of Herbologists. ++}
+A standard Herbology technique is discovered to cure previously untreatable magical maladies. Use a graph of the labor market for Herbologists to show the impact of the new technique.
 
 :::
 
@@ -74,13 +66,13 @@ Molly Weasley recently started an hourly wage job as a Herbologist at a large He
 
 :::
 
-### {++ Q3 | Molly’s Choice ++}
+### Q3 | Molly’s Choice
 
-{++ Molly’s wage is her income. For each change, put your labor market graph alongside a graph of her consumer’s problem. ++}
+Molly’s wage is her income. Use a labor market graph alongside a graph of her consumer’s problem.
 
-{++a)++} Use two graphs, one of the labor market and one of the consumer’s problem, to show what would happen to Molly’s choice of Yorkshire puddings following the release of a blockbuster wizarding film that glamorized the adventurous and mystical aspects of Herbology, with a dramatic rise in the popularity of the profession among young witches and wizards.
+a\) Use two graphs to show what would happen to Molly’s choice of Yorkshire puddings following the release of a blockbuster wizarding film that glamorized the adventurous and mystical aspects of Herbology, with a dramatic rise in the popularity of the profession among witches and wizards.
 
-{++b)++} Use two graphs, one of the labor market and one of the consumer’s problem, to show what would happen to Molly’s choice of Yorkshire puddings after the discovery that a standard Herbology technique could cure previously untreatable magical maladies, raising the demand for Herbologists.
+b\) Use two graphs to show what would happen to Molly’s choice of Yorkshire puddings after the discovery that a standard Herbology technique could cure previously untreatable magical maladies.
 
 :::: {.columns gutter=1em}
 
@@ -108,7 +100,7 @@ Molly Weasley recently started an hourly wage job as a Herbologist at a large He
 
 ### Q4 | New Yorkshire Pudding Stands
 
-{++ Extra practice: the market for a good is not part of this episode. ++}
+*Extra practice: the market for a good is not part of this episode.*
 
 Use two graphs to show what would happen to Molly’s choice of Yorkshire puddings if the number of stands selling the food were to increase.
 

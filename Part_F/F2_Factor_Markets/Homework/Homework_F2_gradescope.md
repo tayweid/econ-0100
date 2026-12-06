@@ -17,71 +17,24 @@ Gradescope parses the code directly. Every input field must sit on its own line 
 - Free response: `|____|` gives a multi-paragraph text box. Any question with one is graded by hand.
 - File uploads: `|files|` lets students upload any file type (a PNG of a figure, a notebook, a PDF). Uploads can be viewed and graded but not annotated.
 
-## Q1: `Labor Market Equilibrium`
+## Q1: `A Dangerous Season`
 
 ```
 Treat Homework as a tool to highlight what you don’t yet understand. Grading is by submission, so there’s no additional points for turning in perfect answers you don’t fully understand. Use your areas of confusion to guide your study. Work in a group and ask others for help.
 
-See Q1 | Labor Market Equilibrium on the Homework F2 handout (the PDF on the course page). Enter your answers here.
+See Q1 | A Dangerous Season on the Homework F2 handout (the PDF on the course page). Enter your answers here.
 ```
 
-### Q1.1: `The equilibrium wage:`
+### Q1.1: `After the dangerous season:`
 
 ```
-(x) rises
-( ) falls
-( ) stays the same
-( ) could rise or fall
+( ) the demand for dragon keepers shifts up
+( ) the demand for dragon keepers shifts down
+(x) the supply of dragon keepers shifts up
+( ) the supply of dragon keepers shifts down
 ```
 
-## Q2: `Marginal Revenue Product`
-
-```
-See Q2 | Marginal Revenue Product on the Homework F2 handout (the PDF on the course page). Enter your answers here.
-```
-
-### Q2.1: `A firm’s demand for labor in the short run is determined by:`
-
-```
-( ) the number of workers looking for a job
-(x) the value of what one more worker produces: the marginal product times the output’s price
-( ) the firm’s fixed costs
-( ) the wage the worker earned at a previous job
-```
-
-## Q3: `Output Price Effects`
-
-```
-See Q3 | Output Price Effects on the Homework F2 handout (the PDF on the course page). Enter your answers here.
-```
-
-### Q3.1: `The demand for labor:`
-
-```
-(x) shifts up
-( ) shifts down
-( ) stays the same
-```
-
-## Q4: `Economic Rent`
-
-```
-See Q4 | Economic Rent on the Homework F2 handout (the PDF on the course page). Enter your answers here.
-```
-
-### Q4.1: `In your own words, what is the economic rent earned by a factor of production?`
-
-```
-|____|
-```
-
-## Q5: `Holiday Deliveries`
-
-```
-See Q5 | Holiday Deliveries on the Homework F2 handout (the PDF on the course page). Enter your answers here. (Claude’s proposed question: leave this one out unless it is on the handout.)
-```
-
-### Q5.1: `The wage for delivery workers:`
+### Q1.2: `The wage for dragon keepers:`
 
 ```
 (x) rises
@@ -89,16 +42,61 @@ See Q5 | Holiday Deliveries on the Homework F2 handout (the PDF on the course pa
 ( ) stays the same
 ```
 
-### Q5.2: `Neville’s budget constraint:`
+### Q1.3: `The number of dragon keepers:`
+
+```
+( ) rises
+(x) falls
+( ) stays the same
+```
+
+## Q2: `Cheaper Tickets`
+
+```
+See Q2 | Cheaper Tickets on the Homework F2 handout (the PDF on the course page). Enter your answers here.
+```
+
+### Q2.1: `After the price of a ticket falls:`
+
+```
+( ) the demand for dragon keepers shifts up
+(x) the demand for dragon keepers shifts down
+( ) the supply of dragon keepers shifts up
+( ) the supply of dragon keepers shifts down
+```
+
+### Q2.2: `The wage for dragon keepers:`
+
+```
+( ) rises
+(x) falls
+( ) stays the same
+```
+
+### Q2.3: `The number of dragon keepers:`
+
+```
+( ) rises
+(x) falls
+( ) stays the same
+```
+
+## Q3: `Charlie’s Choice`
+
+```
+See Q3 | Charlie’s Choice on the Homework F2 handout (the PDF on the course page). Enter your answers here.
+```
+
+### Q3.1: `After the dangerous season, Charlie’s budget constraint:`
 
 ```
 (x) shifts out, parallel to the first one
 ( ) shifts in, parallel to the first one
-( ) pivots out along the chocolate frog axis
-( ) pivots in along the chocolate frog axis
+( ) pivots out along the treacle tart axis
+( ) pivots in along the treacle tart axis
 ```
 
-### Q5.3: `Neville’s choice of chocolate frogs:`
+### Q3.2: `After the dangerous season, Charlie’s choice of treacle tarts:`
 
 ```
 (x) rises
@@ -106,7 +104,24 @@ See Q5 | Holiday Deliveries on the Homework F2 handout (the PDF on the course pa
 ( ) stays the same
 ```
 
-### Q5.4: `Upload a photo or scan of your two graphs.`
+### Q3.3: `After the price of a ticket falls, Charlie’s budget constraint:`
+
+```
+( ) shifts out, parallel to the first one
+(x) shifts in, parallel to the first one
+( ) pivots out along the treacle tart axis
+( ) pivots in along the treacle tart axis
+```
+
+### Q3.4: `After the price of a ticket falls, Charlie’s choice of treacle tarts:`
+
+```
+( ) rises
+(x) falls
+( ) stays the same
+```
+
+### Q3.5: `Upload a photo or scan of your graphs.`
 
 ```
 |files|
