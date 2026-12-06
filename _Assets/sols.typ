@@ -20,8 +20,7 @@
 // coordinates to positions inside the box.
 
 #let graph(xmax, ymax, xlabel: "", ylabel: "", w: 210pt, h: 160pt,
-           xticks: (), yticks: (), ..items) = {
-  let m = 26pt
+           xticks: (), yticks: (), m: 26pt, ..items) = {
   let px(x) = m + (w - 2 * m) * x / xmax
   let py(y) = h - m - (h - 2 * m) * y / ymax
   box(width: w, height: h, {

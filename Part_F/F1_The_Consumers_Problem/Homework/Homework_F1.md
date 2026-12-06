@@ -12,7 +12,7 @@ plass:
 
 ## Hagrid’s Problem
 
-Hagrid, the Keeper of Keys and Grounds at Hogwarts School of Witchcraft and Wizardry, is considering purchasing two goods his upcoming Halloween celebration: pumpkins (P) at a price of 1 galleon, and butter beer (B) at a price of 4 galleons (both of which are normal goods). Hagrid’s budget cannot exceed his income of 80 galleons from his business placing rescued magical creatures in good homes.
+Hagrid, the Keeper of Keys and Grounds at Hogwarts School of Witchcraft and Wizardry, is considering purchasing two goods his upcoming Halloween celebration: pumpkins (P) at a price of 1 coin, and butter beer (B) at a price of 4 coins (both of which are normal goods). Hagrid’s budget cannot exceed his income of 80 coins from his business placing rescued magical creatures in good homes.
 
 :::: {.columns gutter=1em}
 
@@ -77,6 +77,8 @@ Use words to describe the intuition for your conclusions, as if you were explain
  
 
 <!-- Source, 2026-11-28. Homework F (Fall 2024, Hagrid’s Problem; Practice_Bank/_archive/Homework_F_v9.md), verbatim, in this fall’s homework layout: the standard italic line replaces the 2024 preamble and its due date, “(of 4)” is dropped from the question titles, and printed axes replace the graph paper. Nothing is added. The questions give no size for the subsidy or the fall in the price of pumpkins; the solutions use 40 galleons and a price of half a galleon as examples. -->
+
+<!-- 2026-12-03, Taylor’s call: “galleons” reads “coins”, as in the Part E Vignettes. -->
 
 <!--
 // GRAPH CODE: keep this note. It draws the embedded graphs in order.

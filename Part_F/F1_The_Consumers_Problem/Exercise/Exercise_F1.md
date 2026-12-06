@@ -16,12 +16,12 @@ plass:
 
 ### Warmup | Left and Right Shoes
 
-Neville only wears shoes in pairs. Show left shoes on the horizontal axis and right shoes on the vertical axis.
+Molly only wears shoes in pairs. Show left shoes on the horizontal axis and right shoes on the vertical axis.
 
 a\) Plot bundle $x$: 3 left shoes; 3 right shoes.\
 b\) Plot bundle $y$: 5 left shoes; 3 right shoes. \
-c\) Does Neville prefer $y$ and $x$?\
-b\) Mark two more bundles he ranks equally with $x$.
+c\) Does Molly prefer $y$ and $x$?\
+d\) Mark two more bundles she ranks equally with $x$.
 
 :::
 
@@ -33,9 +33,9 @@ b\) Mark two more bundles he ranks equally with $x$.
 
 ::::
 
-## Neville’s Problem
+## Molly’s Problem
 
-Neville works in the delivery industry and has $100$ galleons to spend on pumpkin pasties which cost $4$ galleons and chocolate frogs which cost $2$ galleons.
+Molly works as a Herbologist and has $100$ coins to spend on roast beef sandwiches which cost $4$ coins and Yorkshire puddings which cost $2$ coins.
 
 :::: {.columns gutter=1em}
 
@@ -43,11 +43,11 @@ Neville works in the delivery industry and has $100$ galleons to spend on pumpki
 
 ### Q1 | Budget Constraint
 
-Set up Neville’s budget constraint with pumpkin pasties on the vertical axis and chocolate frogs on the horizontal axis. Clearly label the axes and intercepts.
+Set up Molly’s budget constraint with roast beef sandwiches on the vertical axis and Yorkshire puddings on the horizontal axis. Clearly label the axes and intercepts.
 
 ### Q2 | Indifference
 
-Drawing the highest indifference curve Neville can achieve, given the budget constraint in Q1. Label the solution to his Consumer’s Problem.
+Drawing the highest indifference curve Molly can achieve, given the budget constraint in Q1. Label the solution to her Consumer’s Problem.
 
 :::
 
@@ -65,7 +65,7 @@ Drawing the highest indifference curve Neville can achieve, given the budget con
 
 ### Q3 | A Blighted Budget
 
-An unusual fungus blight in Columbia causes the price of chocolate frogs to double right before the winter holiday season. Graph how Neville’s problem and his optimal quantity of chocolate frogs changes from Q2.
+An unusual fungus blight in Columbia causes the price of Yorkshire puddings to double right before the winter holiday season. Graph how Molly’s problem and her optimal quantity of Yorkshire puddings changes from Q2.
 
 :::
 
@@ -81,9 +81,9 @@ An unusual fungus blight in Columbia causes the price of chocolate frogs to doub
 
 ::: {.column width=54.995%}
 
-### Q4 | Holiday Delivery Surge
+### Q4 | Holiday Herbology Surge
 
-The holiday season saw an increase in demand for deliveries (his chosen career), leading him to earn an extra $40$ galleons. Use a graph to show what happened to Neville’s optimal consumption bundle in response to the surge during the holiday season. Both are normal goods, meaning demand increases with income.
+The holiday season saw an increase in demand for Herbologists (her chosen career), leading her to earn an extra $40$ coins. Use a graph to show what happened to Molly’s optimal consumption bundle in response to the surge during the holiday season. Both are normal goods, meaning demand increases with income.
 
 :::
 
@@ -94,6 +94,10 @@ The holiday season saw an increase in demand for deliveries (his chosen career),
 :::
 
 ::::
+
+<!-- Swap, 2026-12-03, at Taylor’s direction: Exercises tell Molly’s story and Vignettes tell Neville’s, so this is Neville’s Problem retold with Molly, the Herbologist of Exercise F2. The numbers and answers are unchanged. Substitutions only: Neville to Molly; pumpkin pasties to roast beef sandwiches (4 galleons, vertical axis); chocolate frogs to Yorkshire puddings (2 galleons, horizontal axis); “works in the delivery industry” to “works as a Herbologist”; in Q4 “Holiday Delivery Surge” to “Holiday Herbology Surge” and “demand for deliveries” to “demand for Herbologists”. The blight in Columbia is kept as written. The Neville version as posted this fall is F_Practice_Bank/Exercise_F1_nevilles-problem_F26.md. The F1 animation and notes still show Neville. -->
+
+<!-- 2026-12-03, Taylor’s call: “galleons” reads “coins”, as in the Part E Vignettes. -->
 
 <!--
 // GRAPH CODE: keep this note. It draws the embedded graphs in order.
