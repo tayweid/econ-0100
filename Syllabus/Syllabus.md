@@ -39,15 +39,10 @@ Reach out to us. But first, check the syllabus and the course page. Your questio
 | **OFFICE HOURS** |   |   |   |
 | :--- | :--- | :--- | :--- |
 | *Tuesday* | 10:15–12:15 | **Aaron** | Posvar 4515 |
-|   | 11–noon | **Zoe** | Posvar 4925 |
 |   | 11–1 | **Fizzah** | Posvar 4911 |
-|   | 2:30–3:30 | **Zoe** | Posvar 4925 |
 | *Wednesday* | 10–noon | **Brianna** | Posvar 4715 |
-|   | 2:30–3:30 | **Taylor** | Posvar 4702 |
-| *Thursday* | 11–noon | **Zoe** | Posvar 4925 |
-|   | 1:30–3:30 | **Behrooz** | Posvar 4925 |
-|   | 2:30–3:30 | **Taylor** | Posvar 4702 |
-|   | 2:30–3:30 | **Zoe** | Posvar 4925 |
+|   | 1–3 | **Brianna** | Posvar 4715 |
+| *Thursday* | 1:30–3:30 | **Behrooz** | Posvar 4925 |
 |   | 3–5 | **Shihas** | Posvar 4911 |
 
 :::
