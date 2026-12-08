@@ -685,7 +685,8 @@ parts:
           when: 'Fri Dec 11, during the Final Exam Period: 8 AM for the Noon section, 9 AM for the 1 PM section'
           description: >-
             You will begin to learn that if you understand the concepts and do the work in the Vignettes, Homework, and Demo, you're going to be in good shape on the Checkpoint.
-          demo: {}                 # Demo F is not built yet: no sheet and no video to link
+          demo:                    # no walkthrough video yet: add a video id here when it is recorded
+            links: [{label: Demo F, file: Part_F/F_Demo/Demo_F.pdf}, {label: Solutions, file: Part_F/F_Demo/Demo_F_sols.pdf}]
           extras_tiles: true
           extras:
             - name: Demo F1
