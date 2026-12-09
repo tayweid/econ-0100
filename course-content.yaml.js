@@ -680,11 +680,9 @@ parts:
           homework: '2026-12-09'
 
       - checkpoint:
-          reattempt: TBA
           date: '2026-12-11'
-          when: 'Fri Dec 11, during the Final Exam Period: 8 AM for the Noon section, 9 AM for the 1 PM section'
           description: >-
-            You will begin to learn that if you understand the concepts and do the work in the Vignettes, Homework, and Demo, you're going to be in good shape on the Checkpoint.
+            Checkpoint F is during the Final Exam Period on Fri Dec 11, at 8 AM for the Noon section, and at 9 AM for the 1 PM section.
           demo:                    # no walkthrough video yet: add a video id here when it is recorded
             links: [{label: Demo F, file: Part_F/F_Demo/Demo_F.pdf}, {label: Solutions, file: Part_F/F_Demo/Demo_F_sols.pdf}]
           extras_tiles: true
