@@ -686,6 +686,7 @@ parts:
             Checkpoint F is during the Final Exam Period on Fri Dec 11, at 8 AM for the Noon section, and at 9 AM for the 1 PM section.
           demo:                    # no walkthrough video yet: add a video id here when it is recorded
             links: [{label: Demo F, file: Part_F/F_Demo/Demo_F.pdf}, {label: Solutions, file: Part_F/F_Demo/Demo_F_sols.pdf}]
+            video: SD2_SnaObgg
           extras_tiles: true
           extras:
             - name: Demo F1
