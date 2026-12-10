@@ -18,7 +18,16 @@ this one: `../Graphite/animation/`.
   conflicts" in the README.
 - Commit the change in Graphite. Do not push; Taylor pushes.
 
-Decisions about other course materials (handouts, checkpoints, notes) go in
-`../Graphite/materials/log/` in the same entry format.
+## Other course materials
+
+Decisions about handouts, checkpoints, notes, announcements and the course
+site are archived in `../Graphite/materials/`.
+
+- **Before work on course materials**, read `../Graphite/materials/README.md`,
+  then `preferences/workflow.md` and the file for what you are working on.
+- **When Taylor states, corrects or approves a preference**, append an entry
+  to this month's file in `../Graphite/materials/log/` in the same entry
+  format and update the matching file in `preferences/`. Commit in Graphite;
+  do not push.
 
 If `../Graphite` is not there, say so and carry on; do not recreate it.
