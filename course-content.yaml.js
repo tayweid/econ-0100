@@ -604,6 +604,7 @@ parts:
           date: '2026-12-02'
           description: >-
             Checkpoint E covers everything in Part E. You will begin to learn that if you understand the concepts and do the work in the Vignettes, Homework, and Demo, you're going to be in good shape on the Checkpoint.
+          reattempt_when: 'in the final exam period'
           links: [{label: Checkpoint V1, file: Part_E/E_Demo/Checkpoint_E_1.pdf}, {label: Solutions V1, file: Part_E/E_Demo/Checkpoint_E_1_sols.pdf}, {label: Checkpoint V2, file: Part_E/E_Demo/Checkpoint_E_2.pdf}, {label: Solutions V2, file: Part_E/E_Demo/Checkpoint_E_2_sols.pdf}]
           steps:
             - name: Overview E
