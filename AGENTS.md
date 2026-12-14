@@ -10,7 +10,8 @@ this one: `../Graphite/animation/`.
   `../Graphite/animation/preferences/`. They hold his current rules and how
   much weight each one carries.
 - **When Taylor states, corrects or approves an animation preference** in a
-  session, record it before the session ends: append an entry to this month's
+  session, record it right then, before carrying on with the build, not at
+  the end of the session: append an entry to this month's
   file in `../Graphite/animation/log/` and update the matching file in
   `preferences/`. The README gives the entry format. Quote him exactly.
 - The archive is separate from `_Style_Guide.md` on purpose. Do not edit the
@@ -25,7 +26,8 @@ site are archived in `../Graphite/materials/`.
 
 - **Before work on course materials**, read `../Graphite/materials/README.md`,
   then `preferences/workflow.md` and the file for what you are working on.
-- **When Taylor states, corrects or approves a preference**, append an entry
+- **When Taylor states, corrects or approves a preference**, right then and
+  not at the end of the session, append an entry
   to this month's file in `../Graphite/materials/log/` in the same entry
   format and update the matching file in `preferences/`. Commit in Graphite;
   do not push.
