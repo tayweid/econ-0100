@@ -4,6 +4,14 @@
 # ones only a filesystem can make). Run it before committing.
 set -e
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
+
+# Styling: _Assets/graphite_values.py is a generated copy of Graphite's tokens.
+# If Graphite is beside this repository, stop when the copy has drifted.
+GRAPHITE=${GRAPHITE:-$ROOT/../Graphite}
+if [ -f "$GRAPHITE/tools/broadcast.py" ]; then
+  python3 "$GRAPHITE/tools/broadcast.py" --check
+fi
+
 ASSETS=${COURSE_ASSETS:-$ROOT/../tayweid.github.io/course-assets}
 if [ ! -f "$ASSETS/check-course" ]; then
   echo "check-course: the shared checker was not found at $ASSETS/check-course" >&2

@@ -6,7 +6,8 @@ Episodes import this once and never re-declare colors, frame, or card idioms:
     sys.path.append(os.path.join(os.path.dirname(__file__), '../_Assets'))
     from style import *
 
-Importing applies the frame config (2:1, 60 fps, dark background).
+Importing applies the frame config (2:1, dark background, and the frame rate
+set in Graphite's tokens).
 """
 
 from manim import *
@@ -23,82 +24,22 @@ from scene_helpers import Raster_Font
 # jobs (gold is text, never a mark). Values are CVD-validated as a set on BG —
 # don't retune one in isolation.
 
-# Base / text tokens
-BG = '#212121'           # the one ground, video and web (was #1f1f1f)
-INK = WHITE
-MUTED = '#696969'        # geometry only: axes, ticks, ghosts, DWL
-CAPTION = '#9E9E9E'      # muted TEXT: subtitles, stored results, axis captions
-TITLE = '#4A8FF0'        # the brand azure — titles only (was #0096FF)
-DEFINITION = '#E5C044'   # only the defined term inside a definition line; question lines
-FOCUS = '#FFE14D'        # transient attention; never a persistent curve color
-
-# Marks — the six persistent colors. The names shadow manim's constants on
-# import so even un-ported code drifts toward spec. BLUE's value is a deep
+# The values themselves (colors, roles, opacities, frame, type scale) are not
+# kept in this file. They are generated from Graphite/tokens.json by
+# Graphite/tools/broadcast.py into graphite_values.py, beside this file, with a
+# dated copy of each change in styling_history/. To change a value, change it
+# in Graphite and run the broadcast; do not edit it here.
+#
+# The mark names (BLUE, ORANGE, GREEN, RED, PURPLE, PINK) replace manim's own
+# on import, so this line must come after `from manim import *`. BLUE is a deep
 # teal: azure is reserved for TITLE.
-BLUE = '#128A9B'
-ORANGE = '#E2803A'
-GREEN = '#34B57A'
-RED = '#C63944'
-RED_TEXT = '#F2959B'     # red for words and numbers: 7.3:1 on BG where RED is 3.1:1 (a colorblind student, 2026-11-29). Lines and dots stay RED.
-PURPLE = '#A99CF2'
-PINK = '#C95AC0'
-
-# Market model (B–E)
-DEMAND = BLUE            # also MPB, MSB
-SUPPLY = ORANGE          # also MPC, MSC, MC
-TOTAL = PURPLE
-DWL = MUTED
-GOV = GREEN
-EXT = PINK
-GUIDE = RED              # P*/Q* lines, equilibrium dot, readouts
-GUIDE_TEXT = RED_TEXT    # the readouts' numbers and names
-AREA_OPACITY = 0.35
-DWL_OPACITY = 0.5
-
-# Part A world
-MOLLY = BLUE
-ANDREW = RED
-CO_OP = PURPLE
-GUILD = CO_OP            # deprecated alias (guild -> co-op rename, 2026-09-02); pre-rename episode code still references it
-CARROTS = ORANGE
-SPINACH = GREEN
-TRADE = PINK             # exchange lines, post-trade bundles, gains-from-trade regions
-# PPF regions: the attainable set takes the owner's color; what's lost is ghosted; what's gained is a gain
-ATTAINABLE = MOLLY
-LOST = MUTED
-GAINED = TRADE
-ON_FILL = BG             # text sitting on a solid token-colored fill (no white strokes)
-
-# Games
-ROW_PLAYER = PINK
-COL_PLAYER = BLUE
-NASH = RED
-EFFICIENT = GREEN
-
-# Consumer (F)
-GOOD_A = BLUE
-GOOD_B = GREEN
-INCOME = RED
-BUDGET = RED
-BUDGET_TEXT = RED_TEXT
-INDIFFERENCE = BLUE
+from graphite_values import *
 
 # ----------------------------------------------------------------- frame
-PIXEL_HEIGHT = 1080
-FPS = 60
 config.background_color = BG
 config.pixel_height = PIXEL_HEIGHT
 config.pixel_width = PIXEL_HEIGHT * 2
 config.frame_rate = FPS
-
-# Type scale by role (multiply a body-size Tex)
-SCALE_EPISODE = 1.5
-SCALE_TITLE = 1.2
-SCALE_BODY = 1.0
-SCALE_CAPTION = 0.8
-SCALE_SUBTITLE = 0.6
-SCALE_TICK = 0.7
-SCALE_CARD = 3.0
 
 # ----------------------------------------------------------------- beats
 # Beats are maniml pausepoints: write `self.pause('B04_wealth')` directly in
@@ -134,7 +75,7 @@ def ticks_lagged(scene, n, run_time=1.0, lag_ratio=0.1):
 # definition/principle cards — is the book (CMU serif). Carve-out: an
 # under-title line that is or becomes math (a stored OC result) is material —
 # pass book=True or skip narration(). One flag, fully reversible.
-NARRATOR_SANS = True
+# NARRATOR_SANS comes from graphite_values (Graphite tokens: stage.narrator_sans).
 
 
 def narration(text):
