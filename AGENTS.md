@@ -11,7 +11,7 @@ this one: `../Graphite/animation/`.
   much weight each one carries.
 - **When Taylor states, corrects or approves an animation preference** in a
   session, record it right then, before carrying on with the build, not at
-  the end of the session: append an entry to this month's
+  the end of the session: append an entry to today's
   file in `../Graphite/animation/log/` and update the matching file in
   `preferences/`. The README gives the entry format. Quote him exactly.
 - The archive is separate from `_Style_Guide.md` on purpose. Do not edit the
@@ -28,7 +28,7 @@ site are archived in `../Graphite/materials/`.
   then `preferences/workflow.md` and the file for what you are working on.
 - **When Taylor states, corrects or approves a preference**, right then and
   not at the end of the session, append an entry
-  to this month's file in `../Graphite/materials/log/` in the same entry
+  to today's file in `../Graphite/materials/log/` in the same entry
   format and update the matching file in `preferences/`. Commit in Graphite;
   do not push.
 
@@ -45,7 +45,7 @@ work on them.
 - **When Taylor states, corrects or approves a preference about an app or an
   interface**, right then and not at the end of the session, add an entry to
   today's file in `../Graphite/apps/log/` and update the matching file in
-  `preferences/`. That log is one file per day, `yyyy_mm_dd.md`, with a
+  `preferences/`. All three logs are one file per day, `yyyy_mm_dd.md`, with a
   section per tool and machine; the README gives the layout and the entry
   format. Write only in your own section. Commit in Graphite; do not push.
 
