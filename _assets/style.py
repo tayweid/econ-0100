@@ -3,7 +3,7 @@
 Episodes import this once and never re-declare colors, frame, or card idioms:
 
     import os, sys
-    sys.path.append(os.path.join(os.path.dirname(__file__), '../_Assets'))
+    sys.path.append(os.path.join(os.path.dirname(__file__), '../_assets'))
     from style import *
 
 Importing applies the frame config (2:1, dark background, and the frame rate

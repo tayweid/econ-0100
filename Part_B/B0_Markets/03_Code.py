@@ -23,7 +23,7 @@ import warnings
 
 warnings.filterwarnings('ignore')
 
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../_Assets'))
+sys.path.append(os.path.join(os.path.dirname(__file__), '../../_assets'))
 from style import *          # palette tokens, frame config, bumper pieces, exercise_card(), FadeAll()
 from style import axes as style_axes
 

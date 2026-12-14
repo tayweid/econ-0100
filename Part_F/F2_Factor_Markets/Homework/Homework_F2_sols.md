@@ -79,7 +79,7 @@ Dragon reserves generate income by selling tickets to see the dragons. As TikTok
 <!--
 // GRAPH CODE: keep this note. It draws the embedded graphs in order.
 // Run scripts/render-sols-figures on this file after editing the code.
-#import "/_Assets/sols.typ": *
+#import "/_assets/sols.typ": *
 #set page(width: auto, height: auto, margin: 2pt)
 #set text(font: "New Computer Modern", size: 10pt)
 #fig-text.update(1.3)

@@ -78,7 +78,7 @@ orientation when seeking backward.
 Graphite's `DEMAND` identifies buyers, demand, and CS; `SUPPLY` identifies
 sellers, supply, and PS; `GOV` means government receipts; `EXT` means the
 outside effect. Text reinforces the colors. All palette, type, and frame
-settings come from [shared style](../../_Assets/style.py), following the
+settings come from [shared style](../../_assets/style.py), following the
 [course guide](../../_Style_Guide.md). The neutral plane is staging, not data.
 
 ## Keep the economic meanings distinct

@@ -16,7 +16,7 @@ The first deliverable should be small: one buyer on a plane, a value indicator a
 - [The main Maxine experiment](Bx_Equilibrium_Video_Maxine_3D.py) contains the useful visual ingredients: a plane, a participant represented by a disk, and a floating bar. Its bar is an illustration, not yet a quantity bound to an economic model.
 - [The 2D prototype](Bx_Equilibrium_Video_Market_2D_Prototype.py) contains useful distinctions between reservation values and offers, but it does not parse as written: the first indentation error is at line 28. Its bargaining loop at lines 96–121 reads economic prices from mobject coordinates. Moving or scaling the drawing can therefore change the supposed economics. Extract ideas rather than adopting this as the shared engine.
 - The Simple/Experiments files explore text visibility but are not a reusable label system. In the currently installed ManimL source, ordinary `Text` inherits a `StringMobject.apply_depth_test(recurse=True)` override. The experiments' `anti_alias_width=0` keyword is incompatible with that override. This is a source-level finding; these scenes were not rendered during this review.
-- [The current B0 scene](../B0_Markets/03_Code.py), [shared style](../../_Assets/style.py), and [style guide](../../_Style_Guide.md) establish the production workflow: a 2:1 frame, semantic colors, Tex labels, flat episode choreography, and explicit pause checkpoints.
+- [The current B0 scene](../B0_Markets/03_Code.py), [shared style](../../_assets/style.py), and [style guide](../../_Style_Guide.md) establish the production workflow: a 2:1 frame, semantic colors, Tex labels, flat episode choreography, and explicit pause checkpoints.
 - [The equilibrium notes](../B2_Equilibrium_and_Welfare/01_Notes_pt1.md) already imagine Maryville's weekly market. [C4's code comments](../C4_Corrective_Policy/03_Code.py) anticipate explaining a tax on one exchange before moving to the market model.
 
 The installed `maniml` command points to the local ManimLive checkout. Its CLI aliases `manim` to ManimL, and its exports include `Square3D` and `Disk3D`. Those names are available in this runtime even though generic Manim Community examples use different APIs. Plain Python importing `manim` is not an equivalent compatibility check.
@@ -107,7 +107,7 @@ For externalities, a transaction can be privately beneficial and socially harmfu
 
 ## A small implementation structure
 
-Keep one shared package under `_Assets/market/`, created incrementally:
+Keep one shared package under `_assets/market/`, created incrementally:
 
 - `model.py`: participants, marginal units, scenario rules, state transitions, immutable events, and the transaction ledger. No Manim imports.
 - `benchmark.py`: competitive and social allocations, supporting price ranges, and welfare comparisons.

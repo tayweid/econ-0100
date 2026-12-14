@@ -10,7 +10,7 @@ from manim import *
 import os
 import sys
 
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../_Assets'))
+sys.path.append(os.path.join(os.path.dirname(__file__), '../../_assets'))
 from style import *
 
 config.frame_rate = 15

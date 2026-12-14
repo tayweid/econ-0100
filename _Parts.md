@@ -89,13 +89,13 @@ Buyers decisions shape the demand curve.
 
 ### Overview
 
-This project contains educational animations for an economics course, organized into 6 parts (A-F) with multiple episodes in each part. Each part has a top-level `Part_X/` directory holding its blocks; shared material (`_Assets/`, `_archive/`, the `_*.md` guides) sits at the repo root. Each episode follows a consistent flat file structure that supports the animation production workflow.
+This project contains educational animations for an economics course, organized into 6 parts (A-F) with multiple episodes in each part. Each part has a top-level `Part_X/` directory holding its blocks; shared material (`_assets/`, `_archive/`, the `_*.md` guides) sits at the repo root. Each episode follows a consistent flat file structure that supports the animation production workflow.
 
 ### Directory Structure
 
 ```
 econ-0100/
-├── _Assets/              # shared style.py, sols.typ, images, sound
+├── _assets/              # shared style.py, sols.typ, images, sound
 ├── _archive/
 ├── Part_A/
 │   ├── A0_Welcome/       # one directory per block, prefixed by part letter and block number

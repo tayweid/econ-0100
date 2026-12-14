@@ -184,7 +184,7 @@ The Ministry of Magic has hired you to design a policy that corrects the market 
 // GRAPH CODE: keep this note. It draws the graphs above; delete it and they can't be redrawn.
 // Each image above is one page of this code, in order. To change a graph, edit it here and
 // run scripts/render-sols-figures on this file. Plass leaves this note out of the PDF.
-#import "/_Assets/sols.typ": *
+#import "/_assets/sols.typ": *
 #set page(width: auto, height: auto, margin: 2pt)
 #set text(font: "New Computer Modern", size: 10pt)
 // every graph is drawn 260pt wide and prints in the right third of a 2:1 grid (about 2/3 size),

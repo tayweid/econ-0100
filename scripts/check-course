@@ -5,7 +5,7 @@
 set -e
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 
-# Styling: _Assets/graphite_values.py is a generated copy of Graphite's tokens.
+# Styling: _assets/graphite_values.py is a generated copy of Graphite's tokens.
 # If Graphite is beside this repository, stop when the copy has drifted.
 GRAPHITE=${GRAPHITE:-$ROOT/../Graphite}
 if [ -f "$GRAPHITE/tools/broadcast.py" ]; then

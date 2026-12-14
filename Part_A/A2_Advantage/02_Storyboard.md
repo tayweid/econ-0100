@@ -103,7 +103,7 @@ AA and CA are **full-frame definition cards**
 (the old `animation_3` rhythm), and the AA label plus its two boxes come back with the tables
 for the CA beat so both concepts are boxed on screen at once.
 
-Exercise cards via `exercise_card()` (promoted from A1's file into `_Assets/style.py`).
+Exercise cards via `exercise_card()` (promoted from A1's file into `_assets/style.py`).
 
 Every animation from the old `03_Code.py` (`animation_0`–`animation_4`) and from A3's pulled-
 forward material (`animation_3`'s gains region + question, `animation_4`'s self-trade sweep and
@@ -134,7 +134,7 @@ fading as the kinked frontier draws, so `Co-op` ends up naming that line.
 
 | # | Script cue | Mode | Action | Status |
 |---|-----------|------|--------|--------|
-| B00 | (housekeeping, before the cold open) | anim | Office-hours card: the photo (`_Assets/Max_Photos/2026_08_31_rounded.png`, rounded corners baked into the alpha) fills the **right half** — equal 0.6 margins top/right/bottom, so its height is the frame's minus two margins; `Come to office hours :)` in TITLE azure at title scale on the **left half** with `2:30 – 3:30 Wed/Thurs` in CAPTION beneath, the pair centred on the photo's own vertical centre. `FadeAll` into the bumper | [ok] |
+| B00 | (housekeeping, before the cold open) | anim | Office-hours card: the photo (`_assets/Max_Photos/2026_08_31_rounded.png`, rounded corners baked into the alpha) fills the **right half** — equal 0.6 margins top/right/bottom, so its height is the frame's minus two margins; `Come to office hours :)` in TITLE azure at title scale on the **left half** with `2:30 – 3:30 Wed/Thurs` in CAPTION beneath, the pair centred on the photo's own vertical centre. `FadeAll` into the bumper | [ok] |
 | B01 | (cold open) | anim | Bumper: raster MICROECONOMICS fades in | [ok] |
 | B01b | — | anim | Flicker, blues cycling | [ok] |
 | B01c | — | anim | `Part A \| Episode 2` joins; thesis line *Better choices alone can increase what's possible.* below | [ok] |
@@ -268,7 +268,7 @@ one-gesture B08c.)
 
 ## Assets needed
 
-- `_Assets/Max_Photos/2026_08_31_rounded.png` — the B00 office-hours photo, derived from
+- `_assets/Max_Photos/2026_08_31_rounded.png` — the B00 office-hours photo, derived from
   `2026_08_31.jpg` (6144×8160) by a one-off PIL pass: downscale to 1600 px tall (1205×1600),
   rounded-rectangle alpha mask at radius 60 px, saved as PNG. The rounding is **baked into the
   alpha** because maniml's `ImageMobject` cannot be masked; regenerating means re-running that
@@ -318,7 +318,7 @@ one-gesture B08c.)
   within ~0.1 of its band centre at full frame.
 - `maniml` has no `TracedPath`; the episode carries a local `trail_behind()` polyline helper.
   It is used twice as of v4 (the straight co-op line at B06/B06b and the kinked specialized
-  frontier at B11d/B11e), which is a stronger case for promoting it to `_Assets/style.py`.
+  frontier at B11d/B11e), which is a stronger case for promoting it to `_assets/style.py`.
 - `maniml` seeds `scene.mobjects` with the `CameraFrame`, and every `play(camera.frame.animate…)`
   puts one back; `exercise_card()` builds `VGroup(*scene.mobjects)` and rejects non-VMobjects,
   so the scene calls a local `drop_frame()` after every camera play. A cleaner fix belongs in

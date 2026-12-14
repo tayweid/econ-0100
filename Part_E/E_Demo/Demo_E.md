@@ -236,7 +236,7 @@ Petunia’s brother Vernon opens **Vernon’s Volumes** on Diagon Alley with an 
 <!--
 // GRAPH CODE: keep this note. It draws the embedded graphs in order.
 // Run scripts/render-sols-figures on this file after editing the code.
-#import "/_Assets/sols.typ": *
+#import "/_assets/sols.typ": *
 #set page(width: auto, height: auto, margin: 2pt)
 #set text(font: "New Computer Modern", size: 10pt)
 #let grid(xs, ys, xmax, ymax) = (px, py) => {

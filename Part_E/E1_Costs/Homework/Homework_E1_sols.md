@@ -187,7 +187,7 @@ The graphs below show each manufacturer’s $ATC$ (blue) and $MC$ (red). Row 1 i
 <!--
 // GRAPH CODE: keep this note. It draws the embedded graphs in order.
 // Run scripts/render-sols-figures on this file after editing the code.
-#import "/_Assets/sols.typ": *
+#import "/_assets/sols.typ": *
 #set page(width: auto, height: auto, margin: 2pt)
 #set text(font: "New Computer Modern", size: 10pt)
 #let dcurve(f, x0, x1, color: black) = (px, py) => {

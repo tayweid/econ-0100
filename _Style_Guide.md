@@ -25,7 +25,7 @@ the ones still open.
 Taylor's latest explicit instructions take precedence over this guide. Where
 this guide and older code disagree, use the current guide, subject to the
 faithful-first-pass rule in §8. Import shared colors and styling from
-`_Assets/style.py`; keep simple layout, timing, and bar-width constants visible
+`_assets/style.py`; keep simple layout, timing, and bar-width constants visible
 in `construct()` so Taylor can edit them. Do not change shared assets or other
 episodes merely to implement a change scoped to one episode.
 
@@ -563,9 +563,9 @@ available space.
 - Production-only intro beats use `0.a`, `0.b`, and so on in storyboard and code. They do not appear in `01_Notes.md`. Student-facing beats begin at `1.*`; storyboard and code share the exact dotted ID and follow the notes' order. Where notes already contain beat links, preserve the matching IDs without requiring IDs to be added to quote-block directions.
 - **Flat and linear code is a user-editing requirement.** Use one `class EpisodeXN(Scene)` and one `construct()` that can be read top to bottom to see what changes on screen. Object construction, placement, plays, and pauses belong there. Use plain named variables, a few visible constants, and straightforward loops for repeated bars. Avoid new per-beat methods, custom choreography helpers, nested helper functions, framework classes, or layers of callbacks that make Taylor jump around to edit a scene. Small inline updater lambdas are appropriate for objects tied to a `ValueTracker`; keep the relationship easy to see. This supersedes the earlier allowance for helper closures and custom choreography classes.
 - **The intro bumper is the explicit reuse exception.** Call the shared `bumper_raster`, `flicker`, and `bumper_title` helpers instead of copying the raster alphabet and flicker implementation into each episode. Keep the episode's thesis and named pause visible in `construct()`. Shared style tokens and simple object factories such as `title()` and `axes()` remain appropriate; they do not hide a sequence of teaching actions.
-- Each beat starts with its dotted-ID comment, such as `# ---- 3.f`, and a stopped beat uses **`self.pause('3.f')`**. Preserve stable IDs and the approved pause placement. ManimL recognizes the literal `self.pause(` in the episode file; helper calls must not hide these boundaries. `self.pause(name, loop=True)` is available for an intentionally repeating live hold. Keep imports from `_Assets` through the existing `sys.path` line and the header `# maniml 03_Code.py EpisodeXN`.
+- Each beat starts with its dotted-ID comment, such as `# ---- 3.f`, and a stopped beat uses **`self.pause('3.f')`**. Preserve stable IDs and the approved pause placement. ManimL recognizes the literal `self.pause(` in the episode file; helper calls must not hide these boundaries. `self.pause(name, loop=True)` is available for an intentionally repeating live hold. Keep imports from `_assets` through the existing `sys.path` line and the header `# maniml 03_Code.py EpisodeXN`.
 - No triple-quoted section markers inside functions (they broke 11 files); use dotted-ID comments such as `# ---- 3.f`.
-- `_Assets/style.py` supplies the shared palette, styling, and bumper helpers. Existing older helpers are available, not instructions to use them. Follow the current 15 fps and layout rules even if a shared legacy default differs; do not refactor shared code outside the authorized edit scope.
+- `_assets/style.py` supplies the shared palette, styling, and bumper helpers. Existing older helpers are available, not instructions to use them. Follow the current 15 fps and layout rules even if a shared legacy default differs; do not refactor shared code outside the authorized edit scope.
 
 ### Animator workflow and division of labor
 
@@ -849,7 +849,7 @@ folders; the Practice Bank archives keep whatever form they were in.
   `![](data:image/svg+xml;base64,...){width=100%}`, inside a grid cell, and
   the Typst that draws them sits at the end of the same file in an HTML
   comment (`<!--` … `-->`), which Plass shows as a note, keeps in the file,
-  and leaves out of the PDF. The comment imports `_Assets/sols.typ`
+  and leaves out of the PDF. The comment imports `_assets/sols.typ`
   (the helpers stay Typst) and draws one graph per page in the order the
   images appear; `scripts/render-sols-figures` compiles it and re-embeds the
   pages, and leaves `_archive/` alone. No image or figure files live on

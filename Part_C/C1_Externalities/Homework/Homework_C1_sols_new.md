@@ -189,7 +189,7 @@ Key: Q1 MSC P = 19 + Q/2, price 20, quantity 20, efficient 14 (P 26), DWL 27; Q2
 // GRAPH CODE: keep this note. It draws the graphs above; delete it and they can't be redrawn.
 // Each image above is one page of this code, in order. To change a graph, edit it here and
 // run scripts/render-sols-figures on this file. Plass leaves this note out of the PDF.
-#import "/_Assets/sols.typ": *
+#import "/_assets/sols.typ": *
 #set page(width: auto, height: auto, margin: 2pt)
 #set text(font: "New Computer Modern", size: 10pt)
 

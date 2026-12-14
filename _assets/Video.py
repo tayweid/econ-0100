@@ -1,7 +1,7 @@
 ## https://docs.manim.community/en/v0.10.0/reference.html
 
 # Model geometry shared across episodes (PPFs, supply, cost, consumer helpers).
-# Import from an episode after adding _Assets to sys.path:  from Video import *
+# Import from an episode after adding _assets to sys.path:  from Video import *
 import os
 import warnings
 from manim import *

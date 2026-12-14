@@ -19,7 +19,7 @@ import warnings
 
 warnings.filterwarnings('ignore')
 
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../_Assets'))
+sys.path.append(os.path.join(os.path.dirname(__file__), '../../_assets'))
 from style import *          # palette tokens, frame config, title(), bumper(), exercise_card(), ...
 from style import axes as style_axes
 from Video import PPF_Molly, PPF_Andrew, PPF_Coop

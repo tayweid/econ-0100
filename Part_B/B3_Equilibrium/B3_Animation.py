@@ -6,7 +6,7 @@ import numpy as np
 import os
 import sys
 
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../_Assets'))
+sys.path.append(os.path.join(os.path.dirname(__file__), '../../_assets'))
 sys.path.append(os.path.join(os.path.dirname(__file__), '../Sim'))
 from style import *
 from style import axes as style_axes
