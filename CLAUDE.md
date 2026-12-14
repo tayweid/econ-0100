@@ -32,4 +32,21 @@ site are archived in `../Graphite/materials/`.
   format and update the matching file in `preferences/`. Commit in Graphite;
   do not push.
 
+## Apps, tools and the site's interface
+
+Decisions about software as software are archived in `../Graphite/apps/`:
+the course page's look, layout and navigation, the course editor, the grade
+and versions tools, notebooks and scripts, and how Taylor wants an agent to
+work on them.
+
+- **Before building or changing a tool or an interface**, read
+  `../Graphite/apps/README.md`, then `preferences/workflow.md` and the other
+  files in `preferences/`.
+- **When Taylor states, corrects or approves a preference about an app or an
+  interface**, right then and not at the end of the session, add an entry to
+  today's file in `../Graphite/apps/log/` and update the matching file in
+  `preferences/`. That log is one file per day, `yyyy_mm_dd.md`, with a
+  section per tool and machine; the README gives the layout and the entry
+  format. Write only in your own section. Commit in Graphite; do not push.
+
 If `../Graphite` is not there, say so and carry on; do not recreate it.
