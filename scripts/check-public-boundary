@@ -1,8 +1,7 @@
 #!/usr/bin/env ruby
 
-# Everything committed to econ-0100 is published. Material that should not be
-# published belongs in ECON_0100 instead: the repository a file is in IS the
-# policy, and this script does not try to second-guess it by inspecting names.
+# Everything committed to econ0100 is published. Keep private assessment drafts
+# and course plans in Checkpoints. Student records stay outside Git.
 #
 # All it still refuses are the things that are never course material and never
 # recoverable once pushed -- credentials and per-student records.
