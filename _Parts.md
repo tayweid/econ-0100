@@ -95,7 +95,7 @@ This project contains educational animations for an economics course, organized 
 
 ```
 econ-0100/
-├── _assets/              # shared style.py, sols.typ, images, sound
+├── _assets/              # shared style.py, figures.py (graphs for handouts), images, sound
 ├── _archive/
 ├── Part_A/
 │   ├── A0_Welcome/       # one directory per block, prefixed by part letter and block number

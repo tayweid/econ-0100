@@ -24,7 +24,7 @@ A blockbuster wizarding film glamorizes the adventurous and mystical aspects of 
 
 ::: {.column width=45.005%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Exercise_F2_1.svg){width=100%}
 
 :::
 
@@ -42,7 +42,7 @@ A standard Herbology technique is discovered to cure previously untreatable magi
 
 ::: {.column width=45.005%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Exercise_F2_2.svg){width=100%}
 
 :::
 
@@ -64,13 +64,13 @@ b\) Use two graphs to show what would happen to Molly’s choice of Yorkshire pu
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Exercise_F2_3.svg){width=100%}
 
 :::
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Exercise_F2_4.svg){width=100%}
 
 :::
 
@@ -81,23 +81,3 @@ b\) Use two graphs to show what would happen to Molly’s choice of Yorkshire pu
 *Extra practice: the market for a good is not part of this episode.*
 
 Use two graphs to show what would happen to Molly’s choice of Yorkshire puddings if the number of stands selling the food were to increase.
-
-<!--
-// GRAPH CODE: keep this note. It draws the embedded graphs in order.
-// Run scripts/render-sols-figures on this file after editing the code.
-#import "/_assets/sols.typ": *
-#set page(width: auto, height: auto, margin: 2pt)
-#set text(font: "New Computer Modern", size: 10pt)
-#fig-text.update(1.3)
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
--->

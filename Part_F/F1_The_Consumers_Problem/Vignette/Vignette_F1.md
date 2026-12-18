@@ -29,7 +29,7 @@ c\) Neville is very good at his job and receives a raise. Draw Neville’s new b
 
 ::: {.column width=32%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F1_1.svg){width=100%}
 
 :::
 
@@ -47,13 +47,13 @@ Use a graph for the treacle tart market on the left and a graph for Neville’s 
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F1_2.svg){width=100%}
 
 :::
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F1_3.svg){width=100%}
 
 :::
 
@@ -71,13 +71,13 @@ This holiday visitors have crowded into Hogsmeade to buy chocolate frogs as gift
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F1_4.svg){width=100%}
 
 :::
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F1_5.svg){width=100%}
 
 :::
 
@@ -106,21 +106,3 @@ This holiday visitors have crowded into Hogsmeade to buy chocolate frogs as gift
 <!-- 2026-12-03: (1) Q1 a), b) and c) are as Taylor edited them in Plass at 12:10, copied to the sheet and the solutions; c) now asks for the budget constraint only, so the Q1 solution graph has no indifference curves. (2) Holiday Surge: so the shift is plainly more buyers and not anyone’s tastes, its first sentence is Claude’s (marked). It read: “This holiday, chocolate frogs have become increasingly popular with other witches and wizards.” -->
 
 <!-- 2026-12-03, Taylor’s call: the vertical good is treacle tarts ($T$), not pumpkin pasties, so it no longer shares the letter P with price; “Fewer Pasty Stands” is “Fewer Tart Stands”. Substitution only. Holiday Surge’s first sentence is Taylor’s rewording of Claude’s. -->
-
-<!--
-// GRAPH CODE: keep this note. It draws the embedded graphs in order.
-// Run scripts/render-sols-figures on this file after editing the code.
-#import "/_assets/sols.typ": *
-#set page(width: auto, height: auto, margin: 2pt)
-#set text(font: "New Computer Modern", size: 10pt)
-#fig-text.update(1.3)
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
-#pagebreak()
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
-#pagebreak()
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
-#pagebreak()
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
-#pagebreak()
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
--->

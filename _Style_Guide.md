@@ -833,8 +833,8 @@ folders; the Practice Bank archives keep whatever form they were in.
 - **Page breaks** are `\newpage` on a line of its own. Homework uses one
   before Q2 so the graph has a full page.
 - **Solution guides** (`*_sols.md`; Typst from 2026-09-17, Markdown since
-  2026-10-12) are one self-contained Plass file per assignment, so they
-  open, edit, and export in Plass with no companion files: the handout's
+  2026-10-12) are one Plass file per assignment, with their graphs in a
+  `figures/` folder beside them: the handout's
   front matter with `number-equations: false` under `plass:`, the handout's
   own question text and blanks, and after each question a solution block,
   `::: solution` … `:::`, which Plass prints in red with a red rule. Its
@@ -845,17 +845,22 @@ folders; the Practice Bank archives keep whatever form they were in.
   tables inside `::: {.table style=grid}`, and a table cell never styles
   math (`**Frogs** ($F$)`, not `**Frogs ($F$)**`). Math is LaTeX, `$...$`
   inline and `$$` display, as in the handouts. Graphs cannot be drawn in
-  Plass, so each one is embedded as a base64 SVG data URL,
-  `![](data:image/svg+xml;base64,...){width=100%}`, inside a grid cell, and
-  the Typst that draws them sits at the end of the same file in an HTML
-  comment (`<!--` … `-->`), which Plass shows as a note, keeps in the file,
-  and leaves out of the PDF. The comment imports `_assets/sols.typ`
-  (the helpers stay Typst) and draws one graph per page in the order the
-  images appear; `scripts/render-sols-figures` compiles it and re-embeds the
-  pages, and leaves `_archive/` alone. No image or figure files live on
-  disk, so a guide opens correctly as a lone file, with no project folder.
-  (A file path like `figures/x.svg` only resolves inside a project folder
-  opened with the Project button, and `..` never resolves.) No raw Typst
+  Plass, so each one is an SVG file in a `figures/` folder beside the guide,
+  linked as `![](figures/Homework_B1_sols_1.svg){width=100%}` inside a grid
+  cell (`figures/` is the folder Plass itself uses for a document's images).
+  The files are named `<guide>_<n>.svg` in the order the graphs appear. A
+  Python notebook draws them, one notebook per block
+  (`Part_B/B1_Demand/B1_Figures.ipynb`; a Demo or Practice Bank folder has
+  its own): one cell per graph, under a heading for the file that shows it.
+  The cell calls the helpers in `_assets/figures.py` (`graph`, `seg`,
+  `fcurve`, `pt`, `shade`, `lbl`, and `sheet` for a grid of panels), which
+  draw with matplotlib in the handouts' Computer Modern, and ends with
+  `save('Homework/figures/Homework_B1_sols_1.svg')`. To change a graph, edit
+  its cell and run it; the guide picks up the new file. Student handouts
+  with blank or printed axes work the same way. From 2026-09-17 to
+  2026-12-18 graphs were base64 data URLs embedded in the guide, drawn by
+  Typst in a comment at the end of the file; `_assets/sols.typ` and
+  `scripts/render-sols-figures` from that method are in `_archive/`. No Typst
   outside the comment. The recitation guide `Recitations/Week_N_sols.md` is
   the same kind of file holding the week's vignette guides one per page; it
   is a copy, so a change to a vignette guide is made there too. To check a

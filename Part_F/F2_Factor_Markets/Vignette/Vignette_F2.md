@@ -25,13 +25,13 @@ Use two graphs, one of the labor market and one of the consumer’s problem, to 
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F2_1.svg){width=100%}
 
 :::
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F2_2.svg){width=100%}
 
 :::
 
@@ -49,13 +49,13 @@ Use two graphs to show what would happen to Neville’s choice of chocolate frog
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F2_3.svg){width=100%}
 
 :::
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F2_4.svg){width=100%}
 
 :::
 
@@ -73,13 +73,13 @@ The Ministry of Magic now requires an Apparition licence for delivery work. Nevi
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F2_5.svg){width=100%}
 
 :::
 
 ::: {.column width=26.001%}
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTU0IDEzNCIgd2lkdGg9IjE1NHB0IiBoZWlnaHQ9IjEzNHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTM0aCAxNTR2IC0xMzRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDBoIDE0MCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTIwKSIgZD0iTSAwIDB2IC0xMjAiLz48L2c+PC9zdmc+){width=100%}
+![](figures/Vignette_F2_6.svg){width=100%}
 
 :::
 
@@ -98,23 +98,3 @@ The Ministry of Magic now requires an Apparition licence for delivery work. Nevi
 <!-- 2026-12-03, Taylor’s call: Owl Post is Q2 in place of A Popular Film (the film is in Exercise F2), and Apparition Licences stays as Q3. Both were written by Claude; Taylor approved them, so their {++ ++} marks are off. The film question with its solution is F_Practice_Bank/Vignette_F2_nevilles-budget_F26_four-questions.md. -->
 
 <!-- 2026-12-03, Taylor’s call: (1) the vertical good is treacle tarts ($T$), not pumpkin pasties, so it no longer shares the letter P with price; “Fewer Pasty Stands” is “Fewer Tart Stands”. Substitution only. (2) Apparition Licences (Vignette F2 Q3, Claude’s wording) is shorter. It read: “Use two graphs, one of the labor market and one of the consumer’s problem, to show what would happen to Neville’s choice of chocolate frogs after the Ministry of Magic begins requiring an Apparition licence for delivery work. Neville has one, but many delivery workers do not and leave the profession.” -->
-
-<!--
-// GRAPH CODE: keep this note. It draws the embedded graphs in order.
-// Run scripts/render-sols-figures on this file after editing the code.
-#import "/_assets/sols.typ": *
-#set page(width: auto, height: auto, margin: 2pt)
-#set text(font: "New Computer Modern", size: 10pt)
-#fig-text.update(1.3)
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
-#pagebreak()
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
-#pagebreak()
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
-#pagebreak()
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
-#pagebreak()
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
-#pagebreak()
-#graph(10, 10, w: 150pt, h: 130pt, m: 10pt)
--->

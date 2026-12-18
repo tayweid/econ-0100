@@ -35,7 +35,7 @@ c\) CS at 30 \_\_\_\_\_\_ CS at 40 \_\_\_\_\_\_ Expenditure at 30 \_\_\_\_\_\_ (
 
 ::: {.column width=23.81%}
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTAiIGhlaWdodD0iMTY1IiB2aWV3Qm94PSIwIDAgMjUwIDE2NSI+PHBhdGggZD0iTTE4IDhWMTQ3SDI0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjEiLz48L3N2Zz4=)
+![](figures/Demo_B_1.svg)
 
 :::
 
@@ -59,7 +59,7 @@ c\) PS at 30 \_\_\_\_\_\_ PS at 40 \_\_\_\_\_\_ Revenue at 30 \_\_\_\_\_\_ (B2.2
 
 ::: {.column width=23.81%}
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTAiIGhlaWdodD0iMTY1IiB2aWV3Qm94PSIwIDAgMjUwIDE2NSI+PHBhdGggZD0iTTE4IDhWMTQ3SDI0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjEiLz48L3N2Zz4=)
+![](figures/Demo_B_1.svg)
 
 :::
 
@@ -95,7 +95,7 @@ d\) What is the deadweight loss if only 100 vials are exchanged? \_\_\_\_\_\_ (B
 
 ::: {.column width=23.81%}
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTAiIGhlaWdodD0iMTY1IiB2aWV3Qm94PSIwIDAgMjUwIDE2NSI+PHBhdGggZD0iTTE4IDhWMTQ3SDI0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjEiLz48cGF0aCBkPSJNNDAgMjRMMjEwIDEzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik00MCAxMjJMMjEwIDI4IiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMjE0IiB5PSIxNDMiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzMyI+RDwvdGV4dD48dGV4dCB4PSIyMTQiIHk9IjMwIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzMiPlM8L3RleHQ+PC9zdmc+)
+![](figures/Demo_B_2.svg)
 
 :::
 
@@ -119,7 +119,7 @@ c\) DWL \_\_\_\_\_\_ Shortage/Excess \_\_\_\_\_\_
 
 ::: {.column width=23.81%}
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTAiIGhlaWdodD0iMTY1IiB2aWV3Qm94PSIwIDAgMjUwIDE2NSI+PHBhdGggZD0iTTE4IDhWMTQ3SDI0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjEiLz48cGF0aCBkPSJNNDAgMjRMMjEwIDEzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik00MCAxMjJMMjEwIDI4IiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMjE0IiB5PSIxNDMiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzMyI+RDwvdGV4dD48dGV4dCB4PSIyMTQiIHk9IjMwIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzMiPlM8L3RleHQ+PC9zdmc+)
+![](figures/Demo_B_2.svg)
 
 :::
 
@@ -147,7 +147,7 @@ f\) The supply curve: *shifted up, stayed the same, shifted down* (B5.1)
 
 ::: {.column width=23.81%}
 
-![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTAiIGhlaWdodD0iMTY1IiB2aWV3Qm94PSIwIDAgMjUwIDE2NSI+PHBhdGggZD0iTTE4IDhWMTQ3SDI0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjEiLz48cGF0aCBkPSJNNDAgMjRMMjEwIDEzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxwYXRoIGQ9Ik00MCAxMjJMMjEwIDI4IiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMjE0IiB5PSIxNDMiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxMyIgZmlsbD0iIzMzMyI+RDwvdGV4dD48dGV4dCB4PSIyMTQiIHk9IjMwIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZpbGw9IiMzMzMiPlM8L3RleHQ+PC9zdmc+)
+![](figures/Demo_B_2.svg)
 
 :::
 

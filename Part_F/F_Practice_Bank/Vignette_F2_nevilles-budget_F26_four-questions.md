@@ -21,13 +21,13 @@ Use two graphs, one of the labor market and one of the consumer’s problem, to 
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=70%}
+![](figures/Vignette_F2_nevilles-budget_F26_four-questions_1.svg){width=70%}
 
 :::
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=70%}
+![](figures/Vignette_F2_nevilles-budget_F26_four-questions_2.svg){width=70%}
 
 :::
 
@@ -41,13 +41,13 @@ Use two graphs, one of the labor market and one of the consumer’s problem, to 
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=70%}
+![](figures/Vignette_F2_nevilles-budget_F26_four-questions_3.svg){width=70%}
 
 :::
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=70%}
+![](figures/Vignette_F2_nevilles-budget_F26_four-questions_4.svg){width=70%}
 
 :::
 
@@ -63,13 +63,13 @@ Use two graphs, one of the labor market and one of the consumer’s problem, to 
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=70%}
+![](figures/Vignette_F2_nevilles-budget_F26_four-questions_5.svg){width=70%}
 
 :::
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=70%}
+![](figures/Vignette_F2_nevilles-budget_F26_four-questions_6.svg){width=70%}
 
 :::
 
@@ -83,13 +83,13 @@ Use two graphs, one of the labor market and one of the consumer’s problem, to 
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=70%}
+![](figures/Vignette_F2_nevilles-budget_F26_four-questions_7.svg){width=70%}
 
 :::
 
 ::: column
 
-![](data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjE5IDE1NCIgd2lkdGg9IjIxOXB0IiBoZWlnaHQ9IjE1NHB0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczpoNT0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94aHRtbCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJub256ZXJvIiBkPSJNIDAgMHYgMTU0aCAyMTl2IC0xNTRaICIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIgMikiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDBoIDE3MyIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbWl0ZXJsaW1pdD0iNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYgMTI0KSIgZD0iTSAwIDB2IC0xMDgiLz48L2c+PC9zdmc+){width=70%}
+![](figures/Vignette_F2_nevilles-budget_F26_four-questions_8.svg){width=70%}
 
 :::
 
@@ -102,27 +102,3 @@ Use two graphs, one of the labor market and one of the consumer’s problem, to 
 <!-- Rebuilt 2026-12-03 at Taylor’s direction: Vignette F2 is the labor market only. New Chocolate Frog Shops, a change in the market for a good, came out; it is in the bank and in neither Vignette (see the note in Vignette F1). The two labor market questions are renumbered Q1 and Q2 and sit beside their graphs. -->
 
 <!-- Draft, 2026-12-03, asked for by Taylor: Owl Post (Q2) and Apparition Licences (Q4) are Claude’s proposals and the only marked text. They run the other way from the two questions already here: Owl Post lowers the demand for delivery workers and Apparition Licences lowers their supply, so the wage falls in Q2 and rises in Q4. Order, so each page holds one side of the market: Q1 and Q2 change the demand for labor (page 1), Q3 and Q4 change the supply (page 2); A Popular Film, which was Q2, is Q3. With four questions the top and bottom margins are 0.5in (they were 1in) and the blank graphs are drawn at 70% of the column width (they were 100%), so two questions fit on each page. -->
-
-<!--
-// GRAPH CODE: keep this note. It draws the embedded graphs in order.
-// Run scripts/render-sols-figures on this file after editing the code.
-#import "/_assets/sols.typ": *
-#set page(width: auto, height: auto, margin: 2pt)
-#set text(font: "New Computer Modern", size: 10pt)
-#fig-text.update(1.3)
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
-#pagebreak()
-#graph(10, 10, w: 215pt, h: 150pt)
--->
