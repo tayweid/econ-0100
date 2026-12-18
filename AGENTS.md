@@ -14,9 +14,13 @@ this one: `../Graphite/animation/`.
   the end of the session: append an entry to today's
   file in `../Graphite/animation/log/` and update the matching file in
   `preferences/`. The README gives the entry format. Quote him exactly.
-- The archive is separate from `_Style_Guide.md` on purpose. Do not edit the
-  style guide to match it, or the reverse; note disagreements under "Open
-  conflicts" in the README.
+- **Keep `_Style_Guide.md` and the Graphite archives in step, so they do not
+  drift.** When a decision changes something the style guide states, update
+  the guide in the same piece of work; when you change the guide, log the
+  change in the matching archive. This holds for all three archives below.
+  Where the guide and an archive already disagree and the dates do not
+  settle which is current, list it under "Open conflicts" in that archive's
+  README and ask Taylor; do not pick a side.
 - Commit the change in Graphite. Do not push; Taylor pushes.
 
 ## Other course materials
